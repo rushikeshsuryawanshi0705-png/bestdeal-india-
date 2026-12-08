@@ -24,6 +24,34 @@ header{background:white;border-bottom:1px solid var(--line);display:flex;align-i
 .features{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin-top:17px}.feature{background:white;border:1px solid var(--line);border-radius:14px;padding:17px}.feature .ico{font-size:22px}.feature h3{font-size:14px;margin:9px 0 5px}.feature p{font-size:12px;color:var(--muted);line-height:1.5;margin:0}
 footer{background:var(--navy);color:#cbd5e8;padding:27px max(5%,calc((100% - 1160px)/2));font-size:11px;line-height:1.7}footer strong{color:white;font-size:14px}
 @media(max-width:850px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:580px){header{padding:14px 17px}.navright .navlabel{display:none}.hero{padding:43px 17px}.search button{padding:11px 13px}.container{padding:25px 14px 40px}.grid{grid-template-columns:1fr}.features{grid-template-columns:1fr}.sectionhead h2{font-size:20px}}
+
+.review-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.review-btn{border:1px solid #dbe3f2;background:#f5f7ff;color:#294bd2;border-radius:9px;padding:8px 11px;font-size:11px;font-weight:800;cursor:pointer}
+.review-count{font-size:11px;color:#65728a;margin-top:6px}
+.review-modal{display:none;position:fixed;inset:0;background:#101b3588;z-index:1000;align-items:center;justify-content:center;padding:16px}
+.review-modal.open{display:flex}
+.review-panel{background:white;border-radius:18px;width:min(100%,480px);max-height:90vh;overflow:auto;padding:20px;box-shadow:0 20px 60px #0003}
+.review-panel h2{margin:0 0 6px;font-size:20px}.review-panel p{color:#66738a;font-size:12px;line-height:1.5}
+.review-panel label{display:block;font-size:12px;font-weight:750;margin:13px 0 6px}
+.review-panel input,.review-panel textarea,.review-panel select{width:100%;border:1px solid #dce3ef;border-radius:9px;padding:11px;font:inherit;font-size:13px}
+.review-panel textarea{min-height:95px;resize:vertical}
+.star-picker{display:flex;gap:6px}.star-picker button{border:0;background:#f2f4f8;border-radius:8px;padding:7px 11px;font-size:22px;cursor:pointer;color:#b8c0ce}.star-picker button.selected{color:#e5a11b;background:#fff6df}
+.review-submit{width:100%;margin-top:15px;border:0;background:#365cf5;color:white;padding:12px;border-radius:10px;font-weight:800;cursor:pointer}
+.review-close{float:right;border:0;background:#f0f2f6;border-radius:50%;width:32px;height:32px;font-size:18px;cursor:pointer}
+.review-entry{border-top:1px solid #edf0f5;padding:10px 0;font-size:12px;line-height:1.5}.review-entry strong{display:block}.review-entry .stars{color:#d99a16}
+.review-warning{background:#fff8e8;border:1px solid #f1e3bb;color:#70531b;padding:10px;border-radius:9px;font-size:11px;line-height:1.5;margin-top:10px}
+
+
+.rating-compare{margin-top:13px;padding:12px;border:1px solid #e8edf5;border-radius:12px;background:#fbfcff}
+.rating-compare h4{margin:0 0 9px;font-size:12px}
+.rating-lines{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+.rating-source{background:white;border:1px solid #edf0f5;border-radius:9px;padding:8px;font-size:11px}
+.rating-source span{display:block;color:#68758b;font-size:10px;margin-bottom:4px}
+.rating-source strong{font-size:14px;color:#b77a0b}
+.bestdeal-score{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:9px;padding:9px;background:#eef8f2;border-radius:9px}
+.bestdeal-score strong{font-size:17px;color:#128455}
+.rating-footnote{font-size:10px;color:#758197;line-height:1.45;margin-top:7px}
+
 </style>
 </head>
 <body>
@@ -37,14 +65,86 @@ footer{background:var(--navy);color:#cbd5e8;padding:27px max(5%,calc((100% - 116
 <button class="chip active" data-cat="all" data-en="All products" data-mr="सर्व प्रॉडक्ट्स" data-hi="सभी प्रोडक्ट">All products</button><button class="chip" data-cat="mobiles" data-en="Mobiles" data-mr="मोबाईल" data-hi="मोबाइल">Mobiles</button><button class="chip" data-cat="computers" data-en="Laptops & tablets" data-mr="लॅपटॉप आणि टॅब्लेट" data-hi="लैपटॉप और टैबलेट">Laptops & tablets</button><button class="chip" data-cat="audio" data-en="Audio" data-mr="ऑडिओ" data-hi="ऑडियो">Audio</button><button class="chip" data-cat="fashion" data-en="Fashion" data-mr="फॅशन" data-hi="फैशन">Fashion</button><button class="chip" data-cat="home" data-en="Home & kitchen" data-mr="घर आणि किचन" data-hi="घर और किचन">Home & kitchen</button><button class="chip" data-cat="beauty" data-en="Beauty" data-mr="ब्युटी" data-hi="ब्यूटी">Beauty</button><button class="chip" data-cat="appliances" data-en="Appliances" data-mr="घरगुती उपकरणे" data-hi="उपकरण">Appliances</button>
 </div>
 <div class="grid" id="results">
-<article class="card" data-name="iphone apple 17 pro mobile smartphone" data-cat="mobiles" data-search="Apple iPhone 17 Pro"><div class="producthead"><div class="emoji">📱</div><div><h3>Apple iPhone 17 Pro</h3><div class="meta">Mobile · Smartphone</div><div class="rating">★ Buyer reviews: not connected</div><span class="tag">Compare retailer offers</span></div></div><div class="pricebox" data-en="Retailer search" data-hi="स्टोर पर खोजें"><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Apple+iPhone+17+Pro" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Apple%20iPhone%2017%20Pro" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
-<article class="card" data-name="samsung galaxy s25 ultra mobile phone" data-cat="mobiles" data-search="Samsung Galaxy S25 Ultra"><div class="producthead"><div class="emoji">📲</div><div><h3>Samsung Galaxy S25 Ultra</h3><div class="meta">Mobile · Smartphone</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Samsung+Galaxy+S25+Ultra" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Samsung%20Galaxy%20S25%20Ultra" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
-<article class="card" data-name="macbook air apple laptop computer" data-cat="computers" data-search="Apple MacBook Air"><div class="producthead"><div class="emoji">💻</div><div><h3>Apple MacBook Air</h3><div class="meta">Laptop · Computer</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Apple+MacBook+Air" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Apple%20MacBook%20Air" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
-<article class="card" data-name="sony wireless headphones earbuds audio" data-cat="audio" data-search="Sony wireless headphones"><div class="producthead"><div class="emoji">🎧</div><div><h3>Sony Wireless Headphones</h3><div class="meta">Audio · Headphones</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Sony+wireless+headphones" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Sony%20wireless%20headphones" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
-<article class="card" data-name="nike running shoes sneakers fashion" data-cat="fashion" data-search="Nike running shoes"><div class="producthead"><div class="emoji">👟</div><div><h3>Nike Running Shoes</h3><div class="meta">Fashion · Footwear</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Nike+running+shoes" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Nike%20running%20shoes" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
-<article class="card" data-name="mixer grinder kitchen appliance home" data-cat="home" data-search="mixer grinder"><div class="producthead"><div class="emoji">🥣</div><div><h3>Mixer Grinder</h3><div class="meta">Home & kitchen · Appliance</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=mixer+grinder" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=mixer%20grinder" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
-<article class="card" data-name="smart tv television electronics home" data-cat="appliances" data-search="smart TV"><div class="producthead"><div class="emoji">📺</div><div><h3>4K Smart TV</h3><div class="meta">Electronics · Television</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=4K+smart+TV" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=4K%20smart%20TV" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
-<article class="card" data-name="face wash sunscreen skincare beauty" data-cat="beauty" data-search="face wash sunscreen"><div class="producthead"><div class="emoji">🧴</div><div><h3>Face Wash & Sunscreen</h3><div class="meta">Beauty · Personal care</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=face+wash+sunscreen" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=face%20wash%20sunscreen" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
+<article class="card" data-name="iphone apple 17 pro mobile smartphone" data-cat="mobiles" data-search="Apple iPhone 17 Pro"><div class="producthead"><div class="emoji">📱</div><div><h3>Apple iPhone 17 Pro</h3><div class="meta">Mobile · Smartphone</div><div class="rating">★ Buyer reviews: not connected</div><span class="tag">Compare retailer offers</span></div></div><div class="pricebox" data-en="Retailer search" data-hi="स्टोर पर खोजें"><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Apple+iPhone+17+Pro" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Apple%20iPhone%2017%20Pro" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="rating-compare">
+<h4>Customer ratings by store</h4>
+<div class="rating-lines">
+<div class="rating-source"><span>Amazon customer rating</span><strong>Not connected</strong><small style="display:block;color:#7b879a;margin-top:4px">Review count: —</small></div>
+<div class="rating-source"><span>Flipkart customer rating</span><strong>Not connected</strong><small style="display:block;color:#7b879a;margin-top:4px">Review count: —</small></div>
+<div class="rating-source"><span>Croma customer rating</span><strong>Not connected</strong><small style="display:block;color:#7b879a;margin-top:4px">Review count: —</small></div>
+<div class="rating-source"><span>Reliance Digital rating</span><strong>Not connected</strong><small style="display:block;color:#7b879a;margin-top:4px">Review count: —</small></div>
+</div>
+<div class="rating-footnote">BestDeal India shows each retailer's own customer rating separately. No combined or calculated BestDeal rating is used. Live ratings, review counts and source links will appear after authorised data integration.</div>
+</div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div><div class="review-actions"><button class="review-btn" type="button" data-review-action="read">Read reviews</button><button class="review-btn" type="button" data-review-action="write">Write a review</button></div><div class="review-count" data-review-count>0 community reviews submitted on this device</div></article>
+<article class="card" data-name="samsung galaxy s25 ultra mobile phone" data-cat="mobiles" data-search="Samsung Galaxy S25 Ultra"><div class="producthead"><div class="emoji">📲</div><div><h3>Samsung Galaxy S25 Ultra</h3><div class="meta">Mobile · Smartphone</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Samsung+Galaxy+S25+Ultra" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Samsung%20Galaxy%20S25%20Ultra" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="rating-compare">
+<h4>Customer ratings by store</h4>
+<div class="rating-lines">
+<div class="rating-source"><span>Amazon customer rating</span><strong>Not connected</strong><small style="display:block;color:#7b879a;margin-top:4px">Review count: —</small></div>
+<div class="rating-source"><span>Flipkart customer rating</span><strong>Not connected</strong><small style="display:block;color:#7b879a;margin-top:4px">Review count: —</small></div>
+<div class="rating-source"><span>Croma customer rating</span><strong>Not connected</strong><small style="display:block;color:#7b879a;margin-top:4px">Review count: —</small></div>
+<div class="rating-source"><span>Reliance Digital rating</span><strong>Not connected</strong><small style="display:block;color:#7b879a;margin-top:4px">Review count: —</small></div>
+</div>
+<div class="rating-footnote">BestDeal India shows each retailer's own customer rating separately. No combined or calculated BestDeal rating is used. Live ratings, review counts and source links will appear after authorised data integration.</div>
+</div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div><div class="review-actions"><button class="review-btn" type="button" data-review-action="read">Read reviews</button><button class="review-btn" type="button" data-review-action="write">Write a review</button></div><div class="review-count" data-review-count>0 community reviews submitted on this device</div></article>
+<article class="card" data-name="macbook air apple laptop computer" data-cat="computers" data-search="Apple MacBook Air"><div class="producthead"><div class="emoji">💻</div><div><h3>Apple MacBook Air</h3><div class="meta">Laptop · Computer</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Apple+MacBook+Air" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Apple%20MacBook%20Air" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="rating-compare">
+<h4>Customer ratings by store</h4>
+<div class="rating-lines">
+<div class="rating-source"><span>Amazon customer rating</span><strong>Not connected</strong><small style="display:block;color:#7b879a;margin-top:4px">Review count: —</small></div>
+<div class="rating-source"><span>Flipkart customer rating</span><strong>Not connected</strong><small style="display:block;color:#7b879a;margin-top:4px">Review count: —</small></div>
+<div class="rating-source"><span>Croma customer rating</span><strong>Not connected</strong><small style="display:block;color:#7b879a;margin-top:4px">Review count: —</small></div>
+<div class="rating-source"><span>Reliance Digital rating</span><strong>Not connected</strong><small style="display:block;color:#7b879a;margin-top:4px">Review count: —</small></div>
+</div>
+<div class="rating-footnote">BestDeal India shows each retailer's own customer rating separately. No combined or calculated BestDeal rating is used. Live ratings, review counts and source links will appear after authorised data integration.</div>
+</div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div><div class="review-actions"><button class="review-btn" type="button" data-review-action="read">Read reviews</button><button class="review-btn" type="button" data-review-action="write">Write a review</button></div><div class="review-count" data-review-count>0 community reviews submitted on this device</div></article>
+<article class="card" data-name="sony wireless headphones earbuds audio" data-cat="audio" data-search="Sony wireless headphones"><div class="producthead"><div class="emoji">🎧</div><div><h3>Sony Wireless Headphones</h3><div class="meta">Audio · Headphones</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Sony+wireless+headphones" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Sony%20wireless%20headphones" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="rating-compare">
+<h4>Customer ratings by store</h4>
+<div class="rating-lines">
+<div class="rating-source"><span>Amazon customer rating</span><strong>Not connected</strong><small style="display:block;color:#7b879a;margin-top:4px">Review count: —</small></div>
+<div class="rating-source"><span>Flipkart customer rating</span><strong>Not connected</strong><small style="display:block;color:#7b879a;margin-top:4px">Review count: —</small></div>
+<div class="rating-source"><span>Croma customer rating</span><strong>Not connected</strong><small style="display:block;color:#7b879a;margin-top:4px">Review count: —</small></div>
+<div class="rating-source"><span>Reliance Digital rating</span><strong>Not connected</strong><small style="display:block;color:#7b879a;margin-top:4px">Review count: —</small></div>
+</div>
+<div class="rating-footnote">BestDeal India shows each retailer's own customer rating separately. No combined or calculated BestDeal rating is used. Live ratings, review counts and source links will appear after authorised data integration.</div>
+</div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div><div class="review-actions"><button class="review-btn" type="button" data-review-action="read">Read reviews</button><button class="review-btn" type="button" data-review-action="write">Write a review</button></div><div class="review-count" data-review-count>0 community reviews submitted on this device</div></article>
+<article class="card" data-name="nike running shoes sneakers fashion" data-cat="fashion" data-search="Nike running shoes"><div class="producthead"><div class="emoji">👟</div><div><h3>Nike Running Shoes</h3><div class="meta">Fashion · Footwear</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Nike+running+shoes" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Nike%20running%20shoes" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="rating-compare">
+<h4>Customer ratings by store</h4>
+<div class="rating-lines">
+<div class="rating-source"><span>Amazon customer rating</span><strong>Not connected</strong><small style="display:block;color:#7b879a;margin-top:4px">Review count: —</small></div>
+<div class="rating-source"><span>Flipkart customer rating</span><strong>Not connected</strong><small style="display:block;color:#7b879a;margin-top:4px">Review count: —</small></div>
+<div class="rating-source"><span>Croma customer rating</span><strong>Not connected</strong><small style="display:block;color:#7b879a;margin-top:4px">Review count: —</small></div>
+<div class="rating-source"><span>Reliance Digital rating</span><strong>Not connected</strong><small style="display:block;color:#7b879a;margin-top:4px">Review count: —</small></div>
+</div>
+<div class="rating-footnote">BestDeal India shows each retailer's own customer rating separately. No combined or calculated BestDeal rating is used. Live ratings, review counts and source links will appear after authorised data integration.</div>
+</div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div><div class="review-actions"><button class="review-btn" type="button" data-review-action="read">Read reviews</button><button class="review-btn" type="button" data-review-action="write">Write a review</button></div><div class="review-count" data-review-count>0 community reviews submitted on this device</div></article>
+<article class="card" data-name="mixer grinder kitchen appliance home" data-cat="home" data-search="mixer grinder"><div class="producthead"><div class="emoji">🥣</div><div><h3>Mixer Grinder</h3><div class="meta">Home & kitchen · Appliance</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=mixer+grinder" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=mixer%20grinder" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="rating-compare">
+<h4>Customer ratings by store</h4>
+<div class="rating-lines">
+<div class="rating-source"><span>Amazon customer rating</span><strong>Not connected</strong><small style="display:block;color:#7b879a;margin-top:4px">Review count: —</small></div>
+<div class="rating-source"><span>Flipkart customer rating</span><strong>Not connected</strong><small style="display:block;color:#7b879a;margin-top:4px">Review count: —</small></div>
+<div class="rating-source"><span>Croma customer rating</span><strong>Not connected</strong><small style="display:block;color:#7b879a;margin-top:4px">Review count: —</small></div>
+<div class="rating-source"><span>Reliance Digital rating</span><strong>Not connected</strong><small style="display:block;color:#7b879a;margin-top:4px">Review count: —</small></div>
+</div>
+<div class="rating-footnote">BestDeal India shows each retailer's own customer rating separately. No combined or calculated BestDeal rating is used. Live ratings, review counts and source links will appear after authorised data integration.</div>
+</div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div><div class="review-actions"><button class="review-btn" type="button" data-review-action="read">Read reviews</button><button class="review-btn" type="button" data-review-action="write">Write a review</button></div><div class="review-count" data-review-count>0 community reviews submitted on this device</div></article>
+<article class="card" data-name="smart tv television electronics home" data-cat="appliances" data-search="smart TV"><div class="producthead"><div class="emoji">📺</div><div><h3>4K Smart TV</h3><div class="meta">Electronics · Television</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=4K+smart+TV" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=4K%20smart%20TV" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="rating-compare">
+<h4>Customer ratings by store</h4>
+<div class="rating-lines">
+<div class="rating-source"><span>Amazon customer rating</span><strong>Not connected</strong><small style="display:block;color:#7b879a;margin-top:4px">Review count: —</small></div>
+<div class="rating-source"><span>Flipkart customer rating</span><strong>Not connected</strong><small style="display:block;color:#7b879a;margin-top:4px">Review count: —</small></div>
+<div class="rating-source"><span>Croma customer rating</span><strong>Not connected</strong><small style="display:block;color:#7b879a;margin-top:4px">Review count: —</small></div>
+<div class="rating-source"><span>Reliance Digital rating</span><strong>Not connected</strong><small style="display:block;color:#7b879a;margin-top:4px">Review count: —</small></div>
+</div>
+<div class="rating-footnote">BestDeal India shows each retailer's own customer rating separately. No combined or calculated BestDeal rating is used. Live ratings, review counts and source links will appear after authorised data integration.</div>
+</div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div><div class="review-actions"><button class="review-btn" type="button" data-review-action="read">Read reviews</button><button class="review-btn" type="button" data-review-action="write">Write a review</button></div><div class="review-count" data-review-count>0 community reviews submitted on this device</div></article>
+<article class="card" data-name="face wash sunscreen skincare beauty" data-cat="beauty" data-search="face wash sunscreen"><div class="producthead"><div class="emoji">🧴</div><div><h3>Face Wash & Sunscreen</h3><div class="meta">Beauty · Personal care</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=face+wash+sunscreen" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=face%20wash%20sunscreen" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="rating-compare">
+<h4>Customer ratings by store</h4>
+<div class="rating-lines">
+<div class="rating-source"><span>Amazon customer rating</span><strong>Not connected</strong><small style="display:block;color:#7b879a;margin-top:4px">Review count: —</small></div>
+<div class="rating-source"><span>Flipkart customer rating</span><strong>Not connected</strong><small style="display:block;color:#7b879a;margin-top:4px">Review count: —</small></div>
+<div class="rating-source"><span>Croma customer rating</span><strong>Not connected</strong><small style="display:block;color:#7b879a;margin-top:4px">Review count: —</small></div>
+<div class="rating-source"><span>Reliance Digital rating</span><strong>Not connected</strong><small style="display:block;color:#7b879a;margin-top:4px">Review count: —</small></div>
+</div>
+<div class="rating-footnote">BestDeal India shows each retailer's own customer rating separately. No combined or calculated BestDeal rating is used. Live ratings, review counts and source links will appear after authorised data integration.</div>
+</div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div><div class="review-actions"><button class="review-btn" type="button" data-review-action="read">Read reviews</button><button class="review-btn" type="button" data-review-action="write">Write a review</button></div><div class="review-count" data-review-count>0 community reviews submitted on this device</div></article>
 <div class="empty" id="empty">No matching demo products. Try another search or choose All products.</div>
 </div>
 <div class="note"><b>Important — demo version:</b> This website currently uses sample catalogue entries and retailer search links. Live prices, automatic discount calculations and verified customer reviews are not connected yet. These are planned features and will be added only through permitted retailer/affiliate APIs or authorised data sources. Never treat sample content as real price or review data.</div>
@@ -78,11 +178,93 @@ footer{background:var(--navy);color:#cbd5e8;padding:27px max(5%,calc((100% - 116
 <section style="margin-top:36px"><div class="sectionhead"><div><h2 data-en="The BestDeal promise" data-hi="BestDeal का वादा">The BestDeal promise</h2><p data-en="A useful buying guide, not just a list of the cheapest prices." data-hi="सिर्फ सबसे कम कीमत नहीं, बल्कि सही खरीदारी में मदद।">A useful buying guide, not just a list of the cheapest prices.</p></div></div><div class="features"><div class="feature"><div class="ico">⚖️</div><h3 data-en="Compare the full deal" data-mr="संपूर्ण ऑफरची तुलना करा" data-hi="पूरी डील की तुलना">Compare the full deal</h3><p data-en="Consider price, seller, delivery, warranty and return policy — not only the discount." data-mr="फक्त डिस्काउंट नाही, तर किंमत, विक्रेता, डिलिव्हरी, वॉरंटी आणि रिटर्न पॉलिसीही तपासा." data-hi="सिर्फ छूट नहीं, कीमत, विक्रेता, डिलीवरी, वारंटी और रिटर्न पॉलिसी भी देखें।">Consider price, seller, delivery, warranty and return policy — not only the discount.</p></div><div class="feature"><div class="ico">🛡️</div><h3 data-en="Trust real buyer feedback" data-mr="खरेदीदारांच्या खऱ्या अभिप्रायावर विश्वास ठेवा" data-hi="असली खरीदारों की राय">Trust real buyer feedback</h3><p data-en="Future ratings will be sourced from authorised review feeds and clearly labelled." data-mr="पुढील रेटिंग अधिकृत रिव्ह्यू स्रोतांमधून घेतली जातील आणि स्पष्टपणे दाखवली जातील." data-hi="भविष्य की रेटिंग अधिकृत स्रोतों से ली जाएगी और साफ तौर पर दिखाई जाएगी।">Future ratings will be sourced from authorised review feeds and clearly labelled.</p></div><div class="feature"><div class="ico">↗️</div><h3 data-en="Buy at the retailer" data-mr="विक्रेत्याकडून खरेदी करा" data-hi="स्टोर से सीधे खरीदें">Buy at the retailer</h3><p data-en="Choose a retailer and complete your purchase on its own website. BestDeal does not collect payments." data-mr="विक्रेता निवडा आणि त्याच्या वेबसाइटवर खरेदी पूर्ण करा. BestDeal पेमेंट स्वीकारत नाही." data-hi="स्टोर चुनें और उसकी वेबसाइट पर खरीदारी पूरी करें। BestDeal भुगतान नहीं लेता।">Choose a retailer and complete your purchase on its own website. BestDeal does not collect payments.</p></div></div></section>
 </main>
 <footer><strong>BestDeal India</strong><br><span data-en="An independent product discovery prototype. Retailer names and trademarks belong to their respective owners. BestDeal India is not affiliated with or endorsed by Amazon, Flipkart or other retailers." data-mr="हे स्वतंत्र प्रॉडक्ट शोध आणि तुलना करण्याचे प्रोटोटाइप आहे. विक्रेत्यांची नावे आणि ट्रेडमार्क त्यांच्या संबंधित मालकांचे आहेत. BestDeal India चा Amazon, Flipkart किंवा इतर विक्रेत्यांशी अधिकृत संबंध नाही." data-hi="यह एक स्वतंत्र प्रोडक्ट तुलना प्रोटोटाइप है। सभी स्टोर के नाम और ट्रेडमार्क उनके संबंधित मालिकों के हैं। BestDeal India का Amazon, Flipkart या अन्य स्टोर से कोई आधिकारिक संबंध नहीं है।">An independent product discovery prototype. Retailer names and trademarks belong to their respective owners. BestDeal India is not affiliated with or endorsed by Amazon, Flipkart or other retailers.</span><br><br>© 2026 BestDeal India · <span data-en="Free starter website — no paid server or database required." data-mr="मोफत सुरुवातीची वेबसाइट — सशुल्क सर्व्हर किंवा डेटाबेसची गरज नाही." data-hi="शुरुआती वेबसाइट मुफ्त है — पेड सर्वर या डेटाबेस की जरूरत नहीं।">Free starter website — no paid server or database required.</span></footer>
+
+<div class="review-modal" id="reviewModal" role="dialog" aria-modal="true" aria-labelledby="reviewModalTitle">
+  <div class="review-panel">
+    <button class="review-close" type="button" id="closeReview" aria-label="Close">×</button>
+    <h2 id="reviewModalTitle">Customer reviews</h2>
+    <p id="reviewProductName"></p>
+    <div class="review-warning">Reviews submitted here are saved only in this browser on this device. They are not yet shared with other visitors or independently verified as purchases. Do not enter personal or sensitive information.</div>
+    <div id="reviewList" style="margin-top:12px"></div>
+    <form id="reviewForm">
+      <label for="reviewerName">Your display name</label>
+      <input id="reviewerName" maxlength="40" placeholder="e.g. Rahul" required>
+      <label>Rating</label>
+      <div class="star-picker" id="starPicker" aria-label="Choose a rating">
+        <button type="button" data-star="1" aria-label="1 star">★</button><button type="button" data-star="2" aria-label="2 stars">★</button><button type="button" data-star="3" aria-label="3 stars">★</button><button type="button" data-star="4" aria-label="4 stars">★</button><button type="button" data-star="5" aria-label="5 stars">★</button>
+      </div>
+      <label for="reviewText">Your product experience</label>
+      <textarea id="reviewText" maxlength="700" placeholder="Share what you liked or disliked..." required></textarea>
+      <button class="review-submit" type="submit">Submit review</button>
+    </form>
+  </div>
+</div>
+
 <script>
 const form=document.getElementById('searchForm'),input=document.getElementById('query'),cards=[...document.querySelectorAll('.card[data-name]')],empty=document.getElementById('empty'),title=document.getElementById('resultTitle');let category='all',lang='en';
 function filter(){const q=input.value.trim().toLowerCase();let count=0;cards.forEach(c=>{const terms=(c.dataset.name+' '+c.dataset.search+' '+c.innerText).toLowerCase();const ok=(category==='all'||c.dataset.cat===category)&&(!q||terms.includes(q));c.style.display=ok?'flex':'none';if(ok)count++});empty.style.display=count?'none':'block';title.textContent=q?(lang==='en'?'Search results for “'+input.value.trim()+'”':lang==='hi'?'“'+input.value.trim()+'” के लिए परिणाम':'“'+input.value.trim()+'” साठी शोध परिणाम'):(lang==='en'?'Explore popular products':lang==='hi'?'लोकप्रिय प्रोडक्ट देखें':'लोकप्रिय प्रॉडक्ट्स पाहा')}
 form.addEventListener('submit',e=>{e.preventDefault();filter();document.getElementById('results').scrollIntoView({behavior:'smooth',block:'start'})});
 document.querySelectorAll('.chip').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.chip').forEach(x=>x.classList.remove('active'));b.classList.add('active');category=b.dataset.cat;filter()}));
 document.getElementById('languageSelect').addEventListener('change',(e)=>{lang=e.target.value;document.documentElement.lang=lang;document.querySelectorAll('[data-en][data-hi]').forEach(el=>{if(el.dataset[lang]) el.textContent=el.dataset[lang]});input.placeholder=lang==='en'?'Search mobiles, fashion, groceries, appliances…':lang==='hi'?'मोबाइल, फैशन, किराना, उपकरण खोजें…':'मोबाईल, फॅशन, किराणा, उपकरणे शोधा…';document.querySelectorAll('.store a').forEach(a=>a.textContent=lang==='en'?'Find price ↗':lang==='hi'?'कीमत देखें ↗':'किंमत पाहा ↗');filter()});
+
+const reviewModal=document.getElementById('reviewModal');
+let activeReviewCard=null, chosenStars=0;
+function productReviews(card){
+  const key='bestdeal_reviews_v1_'+(card.dataset.name||'product').toLowerCase().replace(/[^a-z0-9]+/g,'-');
+  try{return JSON.parse(localStorage.getItem(key)||'[]')}catch(e){return []}
+}
+function saveProductReviews(card,list){
+  const key='bestdeal_reviews_v1_'+(card.dataset.name||'product').toLowerCase().replace(/[^a-z0-9]+/g,'-');
+  localStorage.setItem(key,JSON.stringify(list));
+}
+function refreshReviewCount(card){
+  const count=productReviews(card).length;
+  const el=card.querySelector('[data-review-count]');
+  if(el) el.textContent=count+' community review'+(count===1?'':'s')+' saved on this device';
+}
+function renderReviewList(card){
+  const list=productReviews(card), target=document.getElementById('reviewList');
+  target.replaceChildren();
+  if(!list.length){const p=document.createElement('p');p.textContent='No community reviews submitted on this device yet.';target.appendChild(p);return;}
+  list.slice().reverse().forEach(item=>{
+    const div=document.createElement('div');div.className='review-entry';
+    const name=document.createElement('strong');name.textContent=item.name+' · '+item.date;
+    const stars=document.createElement('div');stars.className='stars';stars.textContent='★'.repeat(item.rating)+'☆'.repeat(5-item.rating);
+    const body=document.createElement('div');body.textContent=item.text;
+    div.append(name,stars,body);target.appendChild(div);
+  });
+}
+function openReview(card,write){
+  activeReviewCard=card;chosenStars=0;
+  document.getElementById('reviewProductName').textContent=card.querySelector('h3')?.textContent||'Product';
+  document.getElementById('reviewModalTitle').textContent=write?'Write a review':'Customer reviews';
+  document.getElementById('reviewForm').style.display=write?'block':'none';
+  document.getElementById('reviewList').style.display='block';
+  document.querySelectorAll('[data-star]').forEach(b=>b.classList.remove('selected'));
+  renderReviewList(card);reviewModal.classList.add('open');
+}
+document.getElementById('results').addEventListener('click',e=>{
+  const btn=e.target.closest('[data-review-action]');if(!btn)return;
+  const card=btn.closest('.card');if(card)openReview(card,btn.dataset.reviewAction==='write');
+});
+document.querySelectorAll('.card[data-name]').forEach(refreshReviewCount);
+document.querySelectorAll('[data-star]').forEach(btn=>btn.addEventListener('click',()=>{
+  chosenStars=Number(btn.dataset.star);
+  document.querySelectorAll('[data-star]').forEach(b=>b.classList.toggle('selected',Number(b.dataset.star)<=chosenStars));
+}));
+document.getElementById('reviewForm').addEventListener('submit',e=>{
+  e.preventDefault();if(!activeReviewCard||chosenStars<1){alert('Please select a star rating.');return;}
+  const name=document.getElementById('reviewerName').value.trim(), textValue=document.getElementById('reviewText').value.trim();
+  if(!name||!textValue)return;
+  const list=productReviews(activeReviewCard);
+  list.push({name,rating:chosenStars,text:textValue,date:new Date().toLocaleDateString()});
+  saveProductReviews(activeReviewCard,list);refreshReviewCount(activeReviewCard);renderReviewList(activeReviewCard);
+  document.getElementById('reviewForm').reset();chosenStars=0;document.querySelectorAll('[data-star]').forEach(b=>b.classList.remove('selected'));
+  document.getElementById('reviewForm').style.display='none';
+  document.getElementById('reviewModalTitle').textContent='Thank you for your review';
+});
+document.getElementById('closeReview').addEventListener('click',()=>reviewModal.classList.remove('open'));
+reviewModal.addEventListener('click',e=>{if(e.target===reviewModal)reviewModal.classList.remove('open')});
+
 </script>
 </body></html>
