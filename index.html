@@ -20,87 +20,10 @@ header{background:white;border-bottom:1px solid var(--line);display:flex;align-i
 .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}.card{background:white;border:1px solid var(--line);border-radius:16px;padding:17px;box-shadow:0 4px 18px #17203307;display:flex;flex-direction:column;min-width:0}.producthead{display:flex;gap:13px;align-items:center}.emoji{width:76px;height:78px;flex-shrink:0;border-radius:13px;background:#f1f4fa;display:grid;place-items:center;font-size:36px}.card h3{font-size:15px;line-height:1.35;margin:0 0 5px}.meta{font-size:11px;color:var(--muted)}.rating{font-size:12px;color:#9b6b12;margin-top:6px}.tag{display:inline-block;margin-top:7px;padding:5px 8px;background:#edf8f2;color:var(--green);font-size:10px;font-weight:800;border-radius:20px}
 .pricebox{border-top:1px solid var(--line);margin-top:15px;padding-top:10px}.store{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 0;border-bottom:1px solid #f0f2f6;font-size:12px}.store:last-child{border:0}.store strong{font-size:13px}.store a{background:#edf1ff;color:#294bd2;text-decoration:none;border-radius:8px;padding:7px 9px;font-size:11px;font-weight:800;white-space:nowrap}.review{font-size:11px;color:var(--muted);line-height:1.5;margin-top:11px}.review b{color:#43516a}
 .note{background:#fff8e8;border:1px solid #f1e3bb;color:#70531b;padding:13px 15px;border-radius:12px;font-size:11px;line-height:1.55;margin-top:20px}
-.empty{display:none;grid-column:1/-1;text-align:center;background:white;border:1px dashed #cbd3e1;padding:35px;border-radius:14px;color:var(--muted)}
+.empty{display:none;grid-column:1/-1;text-align:center;background:white;border:1px dashed #cbd3e1;padding:25px;border-radius:14px;color:var(--muted)}.external-search{display:flex;flex-wrap:wrap;justify-content:center;gap:9px;margin-top:16px}.external-search a{background:#edf1ff;color:#294bd2;text-decoration:none;border-radius:9px;padding:9px 12px;font-size:12px;font-weight:800}
 .features{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin-top:17px}.feature{background:white;border:1px solid var(--line);border-radius:14px;padding:17px}.feature .ico{font-size:22px}.feature h3{font-size:14px;margin:9px 0 5px}.feature p{font-size:12px;color:var(--muted);line-height:1.5;margin:0}
 footer{background:var(--navy);color:#cbd5e8;padding:27px max(5%,calc((100% - 1160px)/2));font-size:11px;line-height:1.7}footer strong{color:white;font-size:14px}
 @media(max-width:850px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:580px){header{padding:14px 17px}.navright .navlabel{display:none}.hero{padding:43px 17px}.search button{padding:11px 13px}.container{padding:25px 14px 40px}.grid{grid-template-columns:1fr}.features{grid-template-columns:1fr}.sectionhead h2{font-size:20px}}
-
-.review-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
-.review-btn{border:1px solid #dbe3f2;background:#f5f7ff;color:#294bd2;border-radius:9px;padding:8px 11px;font-size:11px;font-weight:800;cursor:pointer}
-.review-count{font-size:11px;color:#65728a;margin-top:6px}
-.review-modal{display:none;position:fixed;inset:0;background:#101b3588;z-index:1000;align-items:center;justify-content:center;padding:16px}
-.review-modal.open{display:flex}
-.review-panel{background:white;border-radius:18px;width:min(100%,480px);max-height:90vh;overflow:auto;padding:20px;box-shadow:0 20px 60px #0003}
-.review-panel h2{margin:0 0 6px;font-size:20px}.review-panel p{color:#66738a;font-size:12px;line-height:1.5}
-.review-panel label{display:block;font-size:12px;font-weight:750;margin:13px 0 6px}
-.review-panel input,.review-panel textarea,.review-panel select{width:100%;border:1px solid #dce3ef;border-radius:9px;padding:11px;font:inherit;font-size:13px}
-.review-panel textarea{min-height:95px;resize:vertical}
-.star-picker{display:flex;gap:6px}.star-picker button{border:0;background:#f2f4f8;border-radius:8px;padding:7px 11px;font-size:22px;cursor:pointer;color:#b8c0ce}.star-picker button.selected{color:#e5a11b;background:#fff6df}
-.review-submit{width:100%;margin-top:15px;border:0;background:#365cf5;color:white;padding:12px;border-radius:10px;font-weight:800;cursor:pointer}
-.review-close{float:right;border:0;background:#f0f2f6;border-radius:50%;width:32px;height:32px;font-size:18px;cursor:pointer}
-.review-entry{border-top:1px solid #edf0f5;padding:10px 0;font-size:12px;line-height:1.5}.review-entry strong{display:block}.review-entry .stars{color:#d99a16}
-.review-warning{background:#fff8e8;border:1px solid #f1e3bb;color:#70531b;padding:10px;border-radius:9px;font-size:11px;line-height:1.5;margin-top:10px}
-
-
-.rating-compare{margin-top:13px;padding:12px;border:1px solid #e8edf5;border-radius:12px;background:#fbfcff}
-.rating-compare h4{margin:0 0 9px;font-size:12px}
-.rating-lines{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
-.rating-source{background:white;border:1px solid #edf0f5;border-radius:9px;padding:8px;font-size:11px}
-.rating-source span{display:block;color:#68758b;font-size:10px;margin-bottom:4px}
-.rating-source strong{font-size:14px;color:#b77a0b}
-.bestdeal-score{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:9px;padding:9px;background:#eef8f2;border-radius:9px}
-.bestdeal-score strong{font-size:17px;color:#128455}
-.rating-footnote{font-size:10px;color:#758197;line-height:1.45;margin-top:7px}
-
-
-.product-detail-modal{display:none;position:fixed;inset:0;background:#101b3588;z-index:950;align-items:flex-end;justify-content:center;padding:0}
-.product-detail-modal.open{display:flex}
-.product-detail-panel{background:#fff;border-radius:20px 20px 0 0;width:min(100%,760px);max-height:92vh;overflow:auto;padding:18px 18px 28px;box-shadow:0 -10px 40px #0002}
-.product-detail-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}
-.product-detail-title{font-size:19px;font-weight:850;margin:0}
-.product-detail-close{border:0;background:#f0f2f6;border-radius:50%;width:34px;height:34px;font-size:20px;cursor:pointer}
-.detail-section{margin-top:16px;border-top:1px solid #edf0f5;padding-top:14px}
-.detail-section h3{font-size:15px;margin:0 0 10px}
-.detail-review-note{font-size:12px;line-height:1.5;color:#68758b;background:#fff8e8;border:1px solid #f1e3bb;border-radius:10px;padding:11px}
-.product-detail-panel .rating-compare{margin-top:8px}
-.product-detail-panel .review-actions{margin-top:12px}
-.card .producthead{cursor:pointer}
-.card .producthead:focus{outline:2px solid #365cf5;outline-offset:3px;border-radius:10px}
-
-
-/* Refined mobile-first comparison and bank-offer UI */
-:root{--bg:#f4f7fc;--blue:#3157e8;--navy:#111d38;--muted:#64718a;--line:#e4eaf3}
-.hero{padding-top:48px;padding-bottom:42px}
-.card{border-radius:19px;box-shadow:0 8px 26px #1c31500a;transition:transform .18s ease,box-shadow .18s ease}
-.card:active{transform:scale(.995)}
-.producthead{align-items:flex-start}
-.emoji{width:82px;height:82px}
-.rating-compare{background:linear-gradient(180deg,#fbfcff,#f7f9fd);border-radius:14px}
-.offer-panel{margin-top:14px;padding:13px;border:1px solid #e4eaf3;border-radius:14px;background:linear-gradient(180deg,#fff,#f9fbff)}
-.offer-heading{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px}
-.offer-heading h4{font-size:13px;margin:0}
-.offer-heading span{font-size:10px;color:#68758b}
-.offer-store{border:1px solid #edf0f5;background:white;border-radius:11px;padding:10px;margin-top:8px}
-.offer-store-head{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:12px;font-weight:800}
-.offer-status{font-size:10px;color:#9a6b12;background:#fff7e6;border-radius:20px;padding:4px 7px;font-weight:750}
-.offer-empty{font-size:11px;color:#68758b;line-height:1.45;margin-top:6px}
-.offer-rule{font-size:10px;color:#7a879b;margin-top:9px;line-height:1.45}
-.offer-chip{display:inline-block;margin:6px 5px 0 0;padding:5px 8px;background:#eef5ff;color:#2e55c9;border-radius:7px;font-size:10px;font-weight:750}
-.detail-section{margin-top:18px}
-@media(max-width:580px){.container{padding-left:14px;padding-right:14px}.grid{grid-template-columns:1fr}.card{padding:15px}.hero h1{font-size:34px}.search{border-radius:13px}.sectionhead h2{font-size:20px}}
-
-
-.offer-tools{display:grid;grid-template-columns:1fr;gap:9px;margin:10px 0}
-.offer-tools label{font-size:11px;font-weight:800;color:#526079}
-.offer-tools select{width:100%;border:1px solid #dce4f0;border-radius:10px;padding:10px;background:#fff;color:#25324a;font:inherit;font-size:12px}
-.offer-store[hidden]{display:none!important}
-.effective-price{margin-top:10px;border:1px solid #dce9df;background:#f4fbf6;border-radius:12px;padding:11px}
-.effective-price h5{margin:0 0 7px;font-size:12px;color:#176a46}
-.effective-price .price-line{display:flex;justify-content:space-between;gap:8px;font-size:11px;padding:4px 0;color:#526079}
-.effective-price .price-final{border-top:1px solid #dce9df;margin-top:5px;padding-top:8px;font-size:13px;font-weight:850;color:#176a46}
-.offer-expiry{font-size:10px;color:#7a879b;margin-top:5px}
-.offer-filter-note{font-size:10px;color:#69768b;line-height:1.4;margin-top:5px}
-
 </style>
 </head>
 <body>
@@ -109,412 +32,85 @@ footer{background:var(--navy);color:#cbd5e8;padding:27px max(5%,calc((100% - 116
 <section class="hero"><div class="kicker" data-en="Make every purchase count" data-mr="प्रत्येक खरेदी योग्य करा" data-hi="हर खरीदारी को बेहतर बनाएं">Make every purchase count</div><h1 data-en="Find the right product at the right price." data-mr="योग्य प्रॉडक्ट योग्य किमतीत शोधा." data-hi="सही प्रोडक्ट, सही कीमत पर खोजें।">Find the right product at the right price.</h1><p data-en="Search across categories, compare retailer offers and check buyer feedback before you decide. When you're ready, continue to the retailer's website to buy." data-mr="वेगवेगळ्या श्रेणींमध्ये प्रॉडक्ट शोधा, विक्रेत्यांच्या किमतींची तुलना करा आणि खरेदीदारांचे अभिप्राय तपासा. खरेदीसाठी विक्रेत्याच्या वेबसाइटवर जा." data-hi="अलग-अलग कैटेगरी में प्रोडक्ट खोजें, दुकानों की कीमतों और खरीदारों की राय की तुलना करें। खरीदने के लिए संबंधित स्टोर की वेबसाइट पर जाएं।">Search across categories, compare retailer offers and check buyer feedback before you decide. When you're ready, continue to the retailer's website to buy.</p>
 <form class="search" id="searchForm"><input id="query" type="search" placeholder="Search mobiles, fashion, groceries, appliances…" aria-label="Search products"><button type="submit" data-en="Search" data-mr="शोधा" data-hi="खोजें">Search</button></form><div class="suggest" data-en="Popular: iPhone · Smart TV · running shoes · mixer grinder" data-mr="लोकप्रिय: iPhone · Smart TV · रनिंग शूज · मिक्सर ग्राइंडर" data-hi="लोकप्रिय: iPhone · Smart TV · जूते · मिक्सर ग्राइंडर">Popular: iPhone · Smart TV · running shoes · mixer grinder</div></section>
 <main class="container">
-<div class="sectionhead"><div><h2 id="resultTitle" data-en="Explore popular products" data-mr="लोकप्रिय प्रॉडक्ट्स पाहा" data-hi="लोकप्रिय प्रोडक्ट देखें">Explore popular products</h2><p data-en="A starter catalogue with retailer search links. Live prices are not connected yet." data-mr="विक्रेत्यांच्या सर्च लिंकसह सुरुवातीची यादी. सध्या थेट किमती जोडलेल्या नाहीत." data-hi="यह शुरुआती कैटलॉग है। अभी लाइव कीमतें कनेक्ट नहीं हैं।">A starter catalogue with retailer search links. Live prices are not connected yet.</p></div></div>
+<div class="sectionhead"><div><h2 id="resultTitle" data-en="Explore popular products" data-mr="लोकप्रिय प्रॉडक्ट्स पाहा" data-hi="लोकप्रिय प्रोडक्ट देखें">Explore popular products</h2><p data-en="Explore products across multiple categories with retailer search links. Live prices are not connected yet." data-mr="विक्रेत्यांच्या सर्च लिंकसह सुरुवातीची यादी. सध्या थेट किमती जोडलेल्या नाहीत." data-hi="यह शुरुआती कैटलॉग है। अभी लाइव कीमतें कनेक्ट नहीं हैं।">Explore products across multiple categories with retailer search links. Live prices are not connected yet.</p></div></div>
 <div class="categories" id="categories">
-<button class="chip active" data-cat="all" data-en="All products" data-mr="सर्व प्रॉडक्ट्स" data-hi="सभी प्रोडक्ट">All products</button><button class="chip" data-cat="mobiles" data-en="Mobiles" data-mr="मोबाईल" data-hi="मोबाइल">Mobiles</button><button class="chip" data-cat="computers" data-en="Laptops & tablets" data-mr="लॅपटॉप आणि टॅब्लेट" data-hi="लैपटॉप और टैबलेट">Laptops & tablets</button><button class="chip" data-cat="audio" data-en="Audio" data-mr="ऑडिओ" data-hi="ऑडियो">Audio</button><button class="chip" data-cat="fashion" data-en="Fashion" data-mr="फॅशन" data-hi="फैशन">Fashion</button><button class="chip" data-cat="home" data-en="Home & kitchen" data-mr="घर आणि किचन" data-hi="घर और किचन">Home & kitchen</button><button class="chip" data-cat="beauty" data-en="Beauty" data-mr="ब्युटी" data-hi="ब्यूटी">Beauty</button><button class="chip" data-cat="appliances" data-en="Appliances" data-mr="घरगुती उपकरणे" data-hi="उपकरण">Appliances</button>
+<button class="chip active" data-cat="all" data-en="All products" data-mr="सर्व प्रॉडक्ट्स" data-hi="सभी प्रोडक्ट">All products</button><button class="chip" data-cat="mobiles" data-en="Mobiles" data-mr="मोबाईल" data-hi="मोबाइल">Mobiles</button><button class="chip" data-cat="computers" data-en="Laptops & tablets" data-mr="लॅपटॉप आणि टॅब्लेट" data-hi="लैपटॉप और टैबलेट">Laptops & tablets</button><button class="chip" data-cat="audio" data-en="Audio" data-mr="ऑडिओ" data-hi="ऑडियो">Audio</button><button class="chip" data-cat="fashion" data-en="Fashion" data-mr="फॅशन" data-hi="फैशन">Fashion</button><button class="chip" data-cat="home" data-en="Home & kitchen" data-mr="घर आणि किचन" data-hi="घर और किचन">Home & kitchen</button><button class="chip" data-cat="beauty" data-en="Beauty" data-mr="ब्युटी" data-hi="ब्यूटी">Beauty</button><button class="chip" data-cat="appliances" data-en="Appliances" data-mr="घरगुती उपकरणे" data-hi="उपकरण">Appliances</button><button class="chip" data-cat="fitness" data-en="Sports & fitness" data-mr="क्रीडा आणि फिटनेस" data-hi="खेल और फिटनेस">Sports & fitness</button><button class="chip" data-cat="toys" data-en="Toys & games" data-mr="खेळणी आणि गेम्स" data-hi="खिलौने और गेम्स">Toys & games</button><button class="chip" data-cat="baby" data-en="Baby products" data-mr="बेबी प्रॉडक्ट्स" data-hi="बेबी प्रोडक्ट">Baby products</button><button class="chip" data-cat="books" data-en="Books & bags" data-mr="पुस्तके आणि बॅग्स" data-hi="किताबें और बैग">Books & bags</button><button class="chip" data-cat="grocery" data-en="Grocery" data-mr="किराणा" data-hi="किराना">Grocery</button>
 </div>
 <div class="grid" id="results">
-<article class="card" data-name="iphone apple 17 pro mobile smartphone" data-cat="mobiles" data-search="Apple iPhone 17 Pro"><div class="producthead"><div class="emoji">📱</div><div><h3>Apple iPhone 17 Pro</h3><div class="meta">Mobile · Smartphone</div><div class="rating">★ Buyer reviews: not connected</div><span class="tag">Compare retailer offers</span></div></div><div class="pricebox" data-en="Retailer search" data-hi="स्टोर पर खोजें"><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Apple+iPhone+17+Pro" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Apple%20iPhone%2017%20Pro" target="_blank" rel="noopener">Find price ↗</a></div></div>
-<div class="offer-panel" data-offers>
-  <div class="offer-heading"><h4>🏦 Bank & card offers</h4><span>Store-wise</span></div>
-  <div class="offer-tools">
-    <label>Filter offers by bank / card
-      <select data-bank-filter aria-label="Filter bank offers">
-        <option value="all">All banks and cards</option>
-        <option value="HDFC">HDFC Bank</option>
-        <option value="ICICI">ICICI Bank</option>
-        <option value="SBI">SBI Card</option>
-        <option value="Axis">Axis Bank</option>
-        <option value="Kotak">Kotak Mahindra Bank</option>
-        <option value="其他">Other banks</option>
-      </select>
-    </label>
-  </div>
-  <div class="offer-store" data-offer-store="Amazon">
-    <div class="offer-store-head"><span>Amazon</span><span class="offer-status">Offers not verified</span></div>
-    <div class="offer-empty">No verified live bank offer is connected yet. Check the retailer checkout page for current eligible cards and terms.</div>
-  </div>
-  <div class="offer-store" data-offer-store="Flipkart">
-    <div class="offer-store-head"><span>Flipkart</span><span class="offer-status">Offers not verified</span></div>
-    <div class="offer-empty">No verified live bank offer is connected yet. HDFC or other card discounts will appear here only after their current offer is confirmed.</div>
-  </div>
-  <div class="offer-store" data-offer-store="Other">
-    <div class="offer-store-head"><span>Croma / Reliance Digital</span><span class="offer-status">Offers not verified</span></div>
-    <div class="offer-empty">Current bank and card offers are not connected yet.</div>
-  </div>
-  
-  <div class="effective-price">
-    <h5>Final effective price</h5>
-    <div class="price-line"><span>Product price</span><strong>Not connected</strong></div>
-    <div class="price-line"><span>Verified bank discount</span><strong>Not connected</strong></div>
-    <div class="price-line"><span>Verified coupon discount</span><strong>Not connected</strong></div>
-    <div class="price-line price-final"><span>Payable price</span><strong>Cannot calculate yet</strong></div>
-    <div class="offer-expiry">Offer validity / expiry: Not available until a current offer is verified.</div>
-  </div>
-  <div class="offer-filter-note" data-filter-note>Bank filters will show matching verified offers when official offer data is connected. No discount is assumed or estimated.</div>
-<div class="offer-rule">Always check eligible card type, minimum transaction value, maximum discount, EMI conditions and offer expiry at checkout.</div>
-</div>
-<div class="rating-compare">
-<h4>Customer ratings by store</h4>
-<div class="rating-lines">
-<div class="rating-source"><span>Amazon customer rating</span><strong>Not connected</strong><small style="display:block;color:#7b879a;margin-top:4px">Review count: —</small></div>
-<div class="rating-source"><span>Flipkart customer rating</span><strong>Not connected</strong><small style="display:block;color:#7b879a;margin-top:4px">Review count: —</small></div>
-<div class="rating-source"><span>Croma customer rating</span><strong>Not connected</strong><small style="display:block;color:#7b879a;margin-top:4px">Review count: —</small></div>
-<div class="rating-source"><span>Reliance Digital rating</span><strong>Not connected</strong><small style="display:block;color:#7b879a;margin-top:4px">Review count: —</small></div>
-</div>
-<div class="rating-footnote">BestDeal India shows each retailer's own customer rating separately. No combined or calculated BestDeal rating is used. Live ratings, review counts and source links will appear after authorised data integration.</div>
-</div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div><div class="review-actions"><button class="review-btn" type="button" data-review-action="read">Read reviews</button><button class="review-btn" type="button" data-review-action="write">Write a review</button></div><div class="review-count" data-review-count>0 community reviews submitted on this device</div></article>
-<article class="card" data-name="samsung galaxy s25 ultra mobile phone" data-cat="mobiles" data-search="Samsung Galaxy S25 Ultra"><div class="producthead"><div class="emoji">📲</div><div><h3>Samsung Galaxy S25 Ultra</h3><div class="meta">Mobile · Smartphone</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Samsung+Galaxy+S25+Ultra" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Samsung%20Galaxy%20S25%20Ultra" target="_blank" rel="noopener">Find price ↗</a></div></div>
-<div class="offer-panel" data-offers>
-  <div class="offer-heading"><h4>🏦 Bank & card offers</h4><span>Store-wise</span></div>
-  <div class="offer-tools">
-    <label>Filter offers by bank / card
-      <select data-bank-filter aria-label="Filter bank offers">
-        <option value="all">All banks and cards</option>
-        <option value="HDFC">HDFC Bank</option>
-        <option value="ICICI">ICICI Bank</option>
-        <option value="SBI">SBI Card</option>
-        <option value="Axis">Axis Bank</option>
-        <option value="Kotak">Kotak Mahindra Bank</option>
-        <option value="其他">Other banks</option>
-      </select>
-    </label>
-  </div>
-  <div class="offer-store">
-    <div class="offer-store-head"><span>Amazon</span><span class="offer-status">Offers not verified</span></div>
-    <div class="offer-empty">No verified live bank offer is connected yet. Check the retailer checkout page for current eligible cards and terms.</div>
-  </div>
-  <div class="offer-store">
-    <div class="offer-store-head"><span>Flipkart</span><span class="offer-status">Offers not verified</span></div>
-    <div class="offer-empty">No verified live bank offer is connected yet. HDFC or other card discounts will appear here only after their current offer is confirmed.</div>
-  </div>
-  <div class="offer-store">
-    <div class="offer-store-head"><span>Croma / Reliance Digital</span><span class="offer-status">Offers not verified</span></div>
-    <div class="offer-empty">Current bank and card offers are not connected yet.</div>
-  </div>
-  
-  <div class="effective-price">
-    <h5>Final effective price</h5>
-    <div class="price-line"><span>Product price</span><strong>Not connected</strong></div>
-    <div class="price-line"><span>Verified bank discount</span><strong>Not connected</strong></div>
-    <div class="price-line"><span>Verified coupon discount</span><strong>Not connected</strong></div>
-    <div class="price-line price-final"><span>Payable price</span><strong>Cannot calculate yet</strong></div>
-    <div class="offer-expiry">Offer validity / expiry: Not available until a current offer is verified.</div>
-  </div>
-  <div class="offer-filter-note" data-filter-note>Bank filters will show matching verified offers when official offer data is connected. No discount is assumed or estimated.</div>
-<div class="offer-rule">Always check eligible card type, minimum transaction value, maximum discount, EMI conditions and offer expiry at checkout.</div>
-</div>
-<div class="rating-compare">
-<h4>Customer ratings by store</h4>
-<div class="rating-lines">
-<div class="rating-source"><span>Amazon customer rating</span><strong>Not connected</strong><small style="display:block;color:#7b879a;margin-top:4px">Review count: —</small></div>
-<div class="rating-source"><span>Flipkart customer rating</span><strong>Not connected</strong><small style="display:block;color:#7b879a;margin-top:4px">Review count: —</small></div>
-<div class="rating-source"><span>Croma customer rating</span><strong>Not connected</strong><small style="display:block;color:#7b879a;margin-top:4px">Review count: —</small></div>
-<div class="rating-source"><span>Reliance Digital rating</span><strong>Not connected</strong><small style="display:block;color:#7b879a;margin-top:4px">Review count: —</small></div>
-</div>
-<div class="rating-footnote">BestDeal India shows each retailer's own customer rating separately. No combined or calculated BestDeal rating is used. Live ratings, review counts and source links will appear after authorised data integration.</div>
-</div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div><div class="review-actions"><button class="review-btn" type="button" data-review-action="read">Read reviews</button><button class="review-btn" type="button" data-review-action="write">Write a review</button></div><div class="review-count" data-review-count>0 community reviews submitted on this device</div></article>
-<article class="card" data-name="macbook air apple laptop computer" data-cat="computers" data-search="Apple MacBook Air"><div class="producthead"><div class="emoji">💻</div><div><h3>Apple MacBook Air</h3><div class="meta">Laptop · Computer</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Apple+MacBook+Air" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Apple%20MacBook%20Air" target="_blank" rel="noopener">Find price ↗</a></div></div>
-<div class="offer-panel" data-offers>
-  <div class="offer-heading"><h4>🏦 Bank & card offers</h4><span>Store-wise</span></div>
-  <div class="offer-tools">
-    <label>Filter offers by bank / card
-      <select data-bank-filter aria-label="Filter bank offers">
-        <option value="all">All banks and cards</option>
-        <option value="HDFC">HDFC Bank</option>
-        <option value="ICICI">ICICI Bank</option>
-        <option value="SBI">SBI Card</option>
-        <option value="Axis">Axis Bank</option>
-        <option value="Kotak">Kotak Mahindra Bank</option>
-        <option value="其他">Other banks</option>
-      </select>
-    </label>
-  </div>
-  <div class="offer-store">
-    <div class="offer-store-head"><span>Amazon</span><span class="offer-status">Offers not verified</span></div>
-    <div class="offer-empty">No verified live bank offer is connected yet. Check the retailer checkout page for current eligible cards and terms.</div>
-  </div>
-  <div class="offer-store">
-    <div class="offer-store-head"><span>Flipkart</span><span class="offer-status">Offers not verified</span></div>
-    <div class="offer-empty">No verified live bank offer is connected yet. HDFC or other card discounts will appear here only after their current offer is confirmed.</div>
-  </div>
-  <div class="offer-store">
-    <div class="offer-store-head"><span>Croma / Reliance Digital</span><span class="offer-status">Offers not verified</span></div>
-    <div class="offer-empty">Current bank and card offers are not connected yet.</div>
-  </div>
-  
-  <div class="effective-price">
-    <h5>Final effective price</h5>
-    <div class="price-line"><span>Product price</span><strong>Not connected</strong></div>
-    <div class="price-line"><span>Verified bank discount</span><strong>Not connected</strong></div>
-    <div class="price-line"><span>Verified coupon discount</span><strong>Not connected</strong></div>
-    <div class="price-line price-final"><span>Payable price</span><strong>Cannot calculate yet</strong></div>
-    <div class="offer-expiry">Offer validity / expiry: Not available until a current offer is verified.</div>
-  </div>
-  <div class="offer-filter-note" data-filter-note>Bank filters will show matching verified offers when official offer data is connected. No discount is assumed or estimated.</div>
-<div class="offer-rule">Always check eligible card type, minimum transaction value, maximum discount, EMI conditions and offer expiry at checkout.</div>
-</div>
-<div class="rating-compare">
-<h4>Customer ratings by store</h4>
-<div class="rating-lines">
-<div class="rating-source"><span>Amazon customer rating</span><strong>Not connected</strong><small style="display:block;color:#7b879a;margin-top:4px">Review count: —</small></div>
-<div class="rating-source"><span>Flipkart customer rating</span><strong>Not connected</strong><small style="display:block;color:#7b879a;margin-top:4px">Review count: —</small></div>
-<div class="rating-source"><span>Croma customer rating</span><strong>Not connected</strong><small style="display:block;color:#7b879a;margin-top:4px">Review count: —</small></div>
-<div class="rating-source"><span>Reliance Digital rating</span><strong>Not connected</strong><small style="display:block;color:#7b879a;margin-top:4px">Review count: —</small></div>
-</div>
-<div class="rating-footnote">BestDeal India shows each retailer's own customer rating separately. No combined or calculated BestDeal rating is used. Live ratings, review counts and source links will appear after authorised data integration.</div>
-</div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div><div class="review-actions"><button class="review-btn" type="button" data-review-action="read">Read reviews</button><button class="review-btn" type="button" data-review-action="write">Write a review</button></div><div class="review-count" data-review-count>0 community reviews submitted on this device</div></article>
-<article class="card" data-name="sony wireless headphones earbuds audio" data-cat="audio" data-search="Sony wireless headphones"><div class="producthead"><div class="emoji">🎧</div><div><h3>Sony Wireless Headphones</h3><div class="meta">Audio · Headphones</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Sony+wireless+headphones" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Sony%20wireless%20headphones" target="_blank" rel="noopener">Find price ↗</a></div></div>
-<div class="offer-panel" data-offers>
-  <div class="offer-heading"><h4>🏦 Bank & card offers</h4><span>Store-wise</span></div>
-  <div class="offer-tools">
-    <label>Filter offers by bank / card
-      <select data-bank-filter aria-label="Filter bank offers">
-        <option value="all">All banks and cards</option>
-        <option value="HDFC">HDFC Bank</option>
-        <option value="ICICI">ICICI Bank</option>
-        <option value="SBI">SBI Card</option>
-        <option value="Axis">Axis Bank</option>
-        <option value="Kotak">Kotak Mahindra Bank</option>
-        <option value="其他">Other banks</option>
-      </select>
-    </label>
-  </div>
-  <div class="offer-store">
-    <div class="offer-store-head"><span>Amazon</span><span class="offer-status">Offers not verified</span></div>
-    <div class="offer-empty">No verified live bank offer is connected yet. Check the retailer checkout page for current eligible cards and terms.</div>
-  </div>
-  <div class="offer-store">
-    <div class="offer-store-head"><span>Flipkart</span><span class="offer-status">Offers not verified</span></div>
-    <div class="offer-empty">No verified live bank offer is connected yet. HDFC or other card discounts will appear here only after their current offer is confirmed.</div>
-  </div>
-  <div class="offer-store">
-    <div class="offer-store-head"><span>Croma / Reliance Digital</span><span class="offer-status">Offers not verified</span></div>
-    <div class="offer-empty">Current bank and card offers are not connected yet.</div>
-  </div>
-  
-  <div class="effective-price">
-    <h5>Final effective price</h5>
-    <div class="price-line"><span>Product price</span><strong>Not connected</strong></div>
-    <div class="price-line"><span>Verified bank discount</span><strong>Not connected</strong></div>
-    <div class="price-line"><span>Verified coupon discount</span><strong>Not connected</strong></div>
-    <div class="price-line price-final"><span>Payable price</span><strong>Cannot calculate yet</strong></div>
-    <div class="offer-expiry">Offer validity / expiry: Not available until a current offer is verified.</div>
-  </div>
-  <div class="offer-filter-note" data-filter-note>Bank filters will show matching verified offers when official offer data is connected. No discount is assumed or estimated.</div>
-<div class="offer-rule">Always check eligible card type, minimum transaction value, maximum discount, EMI conditions and offer expiry at checkout.</div>
-</div>
-<div class="rating-compare">
-<h4>Customer ratings by store</h4>
-<div class="rating-lines">
-<div class="rating-source"><span>Amazon customer rating</span><strong>Not connected</strong><small style="display:block;color:#7b879a;margin-top:4px">Review count: —</small></div>
-<div class="rating-source"><span>Flipkart customer rating</span><strong>Not connected</strong><small style="display:block;color:#7b879a;margin-top:4px">Review count: —</small></div>
-<div class="rating-source"><span>Croma customer rating</span><strong>Not connected</strong><small style="display:block;color:#7b879a;margin-top:4px">Review count: —</small></div>
-<div class="rating-source"><span>Reliance Digital rating</span><strong>Not connected</strong><small style="display:block;color:#7b879a;margin-top:4px">Review count: —</small></div>
-</div>
-<div class="rating-footnote">BestDeal India shows each retailer's own customer rating separately. No combined or calculated BestDeal rating is used. Live ratings, review counts and source links will appear after authorised data integration.</div>
-</div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div><div class="review-actions"><button class="review-btn" type="button" data-review-action="read">Read reviews</button><button class="review-btn" type="button" data-review-action="write">Write a review</button></div><div class="review-count" data-review-count>0 community reviews submitted on this device</div></article>
-<article class="card" data-name="nike running shoes sneakers fashion" data-cat="fashion" data-search="Nike running shoes"><div class="producthead"><div class="emoji">👟</div><div><h3>Nike Running Shoes</h3><div class="meta">Fashion · Footwear</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Nike+running+shoes" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Nike%20running%20shoes" target="_blank" rel="noopener">Find price ↗</a></div></div>
-<div class="offer-panel" data-offers>
-  <div class="offer-heading"><h4>🏦 Bank & card offers</h4><span>Store-wise</span></div>
-  <div class="offer-tools">
-    <label>Filter offers by bank / card
-      <select data-bank-filter aria-label="Filter bank offers">
-        <option value="all">All banks and cards</option>
-        <option value="HDFC">HDFC Bank</option>
-        <option value="ICICI">ICICI Bank</option>
-        <option value="SBI">SBI Card</option>
-        <option value="Axis">Axis Bank</option>
-        <option value="Kotak">Kotak Mahindra Bank</option>
-        <option value="其他">Other banks</option>
-      </select>
-    </label>
-  </div>
-  <div class="offer-store">
-    <div class="offer-store-head"><span>Amazon</span><span class="offer-status">Offers not verified</span></div>
-    <div class="offer-empty">No verified live bank offer is connected yet. Check the retailer checkout page for current eligible cards and terms.</div>
-  </div>
-  <div class="offer-store">
-    <div class="offer-store-head"><span>Flipkart</span><span class="offer-status">Offers not verified</span></div>
-    <div class="offer-empty">No verified live bank offer is connected yet. HDFC or other card discounts will appear here only after their current offer is confirmed.</div>
-  </div>
-  <div class="offer-store">
-    <div class="offer-store-head"><span>Croma / Reliance Digital</span><span class="offer-status">Offers not verified</span></div>
-    <div class="offer-empty">Current bank and card offers are not connected yet.</div>
-  </div>
-  
-  <div class="effective-price">
-    <h5>Final effective price</h5>
-    <div class="price-line"><span>Product price</span><strong>Not connected</strong></div>
-    <div class="price-line"><span>Verified bank discount</span><strong>Not connected</strong></div>
-    <div class="price-line"><span>Verified coupon discount</span><strong>Not connected</strong></div>
-    <div class="price-line price-final"><span>Payable price</span><strong>Cannot calculate yet</strong></div>
-    <div class="offer-expiry">Offer validity / expiry: Not available until a current offer is verified.</div>
-  </div>
-  <div class="offer-filter-note" data-filter-note>Bank filters will show matching verified offers when official offer data is connected. No discount is assumed or estimated.</div>
-<div class="offer-rule">Always check eligible card type, minimum transaction value, maximum discount, EMI conditions and offer expiry at checkout.</div>
-</div>
-<div class="rating-compare">
-<h4>Customer ratings by store</h4>
-<div class="rating-lines">
-<div class="rating-source"><span>Amazon customer rating</span><strong>Not connected</strong><small style="display:block;color:#7b879a;margin-top:4px">Review count: —</small></div>
-<div class="rating-source"><span>Flipkart customer rating</span><strong>Not connected</strong><small style="display:block;color:#7b879a;margin-top:4px">Review count: —</small></div>
-<div class="rating-source"><span>Croma customer rating</span><strong>Not connected</strong><small style="display:block;color:#7b879a;margin-top:4px">Review count: —</small></div>
-<div class="rating-source"><span>Reliance Digital rating</span><strong>Not connected</strong><small style="display:block;color:#7b879a;margin-top:4px">Review count: —</small></div>
-</div>
-<div class="rating-footnote">BestDeal India shows each retailer's own customer rating separately. No combined or calculated BestDeal rating is used. Live ratings, review counts and source links will appear after authorised data integration.</div>
-</div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div><div class="review-actions"><button class="review-btn" type="button" data-review-action="read">Read reviews</button><button class="review-btn" type="button" data-review-action="write">Write a review</button></div><div class="review-count" data-review-count>0 community reviews submitted on this device</div></article>
-<article class="card" data-name="mixer grinder kitchen appliance home" data-cat="home" data-search="mixer grinder"><div class="producthead"><div class="emoji">🥣</div><div><h3>Mixer Grinder</h3><div class="meta">Home & kitchen · Appliance</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=mixer+grinder" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=mixer%20grinder" target="_blank" rel="noopener">Find price ↗</a></div></div>
-<div class="offer-panel" data-offers>
-  <div class="offer-heading"><h4>🏦 Bank & card offers</h4><span>Store-wise</span></div>
-  <div class="offer-tools">
-    <label>Filter offers by bank / card
-      <select data-bank-filter aria-label="Filter bank offers">
-        <option value="all">All banks and cards</option>
-        <option value="HDFC">HDFC Bank</option>
-        <option value="ICICI">ICICI Bank</option>
-        <option value="SBI">SBI Card</option>
-        <option value="Axis">Axis Bank</option>
-        <option value="Kotak">Kotak Mahindra Bank</option>
-        <option value="其他">Other banks</option>
-      </select>
-    </label>
-  </div>
-  <div class="offer-store">
-    <div class="offer-store-head"><span>Amazon</span><span class="offer-status">Offers not verified</span></div>
-    <div class="offer-empty">No verified live bank offer is connected yet. Check the retailer checkout page for current eligible cards and terms.</div>
-  </div>
-  <div class="offer-store">
-    <div class="offer-store-head"><span>Flipkart</span><span class="offer-status">Offers not verified</span></div>
-    <div class="offer-empty">No verified live bank offer is connected yet. HDFC or other card discounts will appear here only after their current offer is confirmed.</div>
-  </div>
-  <div class="offer-store">
-    <div class="offer-store-head"><span>Croma / Reliance Digital</span><span class="offer-status">Offers not verified</span></div>
-    <div class="offer-empty">Current bank and card offers are not connected yet.</div>
-  </div>
-  
-  <div class="effective-price">
-    <h5>Final effective price</h5>
-    <div class="price-line"><span>Product price</span><strong>Not connected</strong></div>
-    <div class="price-line"><span>Verified bank discount</span><strong>Not connected</strong></div>
-    <div class="price-line"><span>Verified coupon discount</span><strong>Not connected</strong></div>
-    <div class="price-line price-final"><span>Payable price</span><strong>Cannot calculate yet</strong></div>
-    <div class="offer-expiry">Offer validity / expiry: Not available until a current offer is verified.</div>
-  </div>
-  <div class="offer-filter-note" data-filter-note>Bank filters will show matching verified offers when official offer data is connected. No discount is assumed or estimated.</div>
-<div class="offer-rule">Always check eligible card type, minimum transaction value, maximum discount, EMI conditions and offer expiry at checkout.</div>
-</div>
-<div class="rating-compare">
-<h4>Customer ratings by store</h4>
-<div class="rating-lines">
-<div class="rating-source"><span>Amazon customer rating</span><strong>Not connected</strong><small style="display:block;color:#7b879a;margin-top:4px">Review count: —</small></div>
-<div class="rating-source"><span>Flipkart customer rating</span><strong>Not connected</strong><small style="display:block;color:#7b879a;margin-top:4px">Review count: —</small></div>
-<div class="rating-source"><span>Croma customer rating</span><strong>Not connected</strong><small style="display:block;color:#7b879a;margin-top:4px">Review count: —</small></div>
-<div class="rating-source"><span>Reliance Digital rating</span><strong>Not connected</strong><small style="display:block;color:#7b879a;margin-top:4px">Review count: —</small></div>
-</div>
-<div class="rating-footnote">BestDeal India shows each retailer's own customer rating separately. No combined or calculated BestDeal rating is used. Live ratings, review counts and source links will appear after authorised data integration.</div>
-</div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div><div class="review-actions"><button class="review-btn" type="button" data-review-action="read">Read reviews</button><button class="review-btn" type="button" data-review-action="write">Write a review</button></div><div class="review-count" data-review-count>0 community reviews submitted on this device</div></article>
-<article class="card" data-name="smart tv television electronics home" data-cat="appliances" data-search="smart TV"><div class="producthead"><div class="emoji">📺</div><div><h3>4K Smart TV</h3><div class="meta">Electronics · Television</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=4K+smart+TV" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=4K%20smart%20TV" target="_blank" rel="noopener">Find price ↗</a></div></div>
-<div class="offer-panel" data-offers>
-  <div class="offer-heading"><h4>🏦 Bank & card offers</h4><span>Store-wise</span></div>
-  <div class="offer-tools">
-    <label>Filter offers by bank / card
-      <select data-bank-filter aria-label="Filter bank offers">
-        <option value="all">All banks and cards</option>
-        <option value="HDFC">HDFC Bank</option>
-        <option value="ICICI">ICICI Bank</option>
-        <option value="SBI">SBI Card</option>
-        <option value="Axis">Axis Bank</option>
-        <option value="Kotak">Kotak Mahindra Bank</option>
-        <option value="其他">Other banks</option>
-      </select>
-    </label>
-  </div>
-  <div class="offer-store">
-    <div class="offer-store-head"><span>Amazon</span><span class="offer-status">Offers not verified</span></div>
-    <div class="offer-empty">No verified live bank offer is connected yet. Check the retailer checkout page for current eligible cards and terms.</div>
-  </div>
-  <div class="offer-store">
-    <div class="offer-store-head"><span>Flipkart</span><span class="offer-status">Offers not verified</span></div>
-    <div class="offer-empty">No verified live bank offer is connected yet. HDFC or other card discounts will appear here only after their current offer is confirmed.</div>
-  </div>
-  <div class="offer-store">
-    <div class="offer-store-head"><span>Croma / Reliance Digital</span><span class="offer-status">Offers not verified</span></div>
-    <div class="offer-empty">Current bank and card offers are not connected yet.</div>
-  </div>
-  
-  <div class="effective-price">
-    <h5>Final effective price</h5>
-    <div class="price-line"><span>Product price</span><strong>Not connected</strong></div>
-    <div class="price-line"><span>Verified bank discount</span><strong>Not connected</strong></div>
-    <div class="price-line"><span>Verified coupon discount</span><strong>Not connected</strong></div>
-    <div class="price-line price-final"><span>Payable price</span><strong>Cannot calculate yet</strong></div>
-    <div class="offer-expiry">Offer validity / expiry: Not available until a current offer is verified.</div>
-  </div>
-  <div class="offer-filter-note" data-filter-note>Bank filters will show matching verified offers when official offer data is connected. No discount is assumed or estimated.</div>
-<div class="offer-rule">Always check eligible card type, minimum transaction value, maximum discount, EMI conditions and offer expiry at checkout.</div>
-</div>
-<div class="rating-compare">
-<h4>Customer ratings by store</h4>
-<div class="rating-lines">
-<div class="rating-source"><span>Amazon customer rating</span><strong>Not connected</strong><small style="display:block;color:#7b879a;margin-top:4px">Review count: —</small></div>
-<div class="rating-source"><span>Flipkart customer rating</span><strong>Not connected</strong><small style="display:block;color:#7b879a;margin-top:4px">Review count: —</small></div>
-<div class="rating-source"><span>Croma customer rating</span><strong>Not connected</strong><small style="display:block;color:#7b879a;margin-top:4px">Review count: —</small></div>
-<div class="rating-source"><span>Reliance Digital rating</span><strong>Not connected</strong><small style="display:block;color:#7b879a;margin-top:4px">Review count: —</small></div>
-</div>
-<div class="rating-footnote">BestDeal India shows each retailer's own customer rating separately. No combined or calculated BestDeal rating is used. Live ratings, review counts and source links will appear after authorised data integration.</div>
-</div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div><div class="review-actions"><button class="review-btn" type="button" data-review-action="read">Read reviews</button><button class="review-btn" type="button" data-review-action="write">Write a review</button></div><div class="review-count" data-review-count>0 community reviews submitted on this device</div></article>
-<article class="card" data-name="face wash sunscreen skincare beauty" data-cat="beauty" data-search="face wash sunscreen"><div class="producthead"><div class="emoji">🧴</div><div><h3>Face Wash & Sunscreen</h3><div class="meta">Beauty · Personal care</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=face+wash+sunscreen" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=face%20wash%20sunscreen" target="_blank" rel="noopener">Find price ↗</a></div></div>
-<div class="offer-panel" data-offers>
-  <div class="offer-heading"><h4>🏦 Bank & card offers</h4><span>Store-wise</span></div>
-  <div class="offer-tools">
-    <label>Filter offers by bank / card
-      <select data-bank-filter aria-label="Filter bank offers">
-        <option value="all">All banks and cards</option>
-        <option value="HDFC">HDFC Bank</option>
-        <option value="ICICI">ICICI Bank</option>
-        <option value="SBI">SBI Card</option>
-        <option value="Axis">Axis Bank</option>
-        <option value="Kotak">Kotak Mahindra Bank</option>
-        <option value="其他">Other banks</option>
-      </select>
-    </label>
-  </div>
-  <div class="offer-store">
-    <div class="offer-store-head"><span>Amazon</span><span class="offer-status">Offers not verified</span></div>
-    <div class="offer-empty">No verified live bank offer is connected yet. Check the retailer checkout page for current eligible cards and terms.</div>
-  </div>
-  <div class="offer-store">
-    <div class="offer-store-head"><span>Flipkart</span><span class="offer-status">Offers not verified</span></div>
-    <div class="offer-empty">No verified live bank offer is connected yet. HDFC or other card discounts will appear here only after their current offer is confirmed.</div>
-  </div>
-  <div class="offer-store">
-    <div class="offer-store-head"><span>Croma / Reliance Digital</span><span class="offer-status">Offers not verified</span></div>
-    <div class="offer-empty">Current bank and card offers are not connected yet.</div>
-  </div>
-  
-  <div class="effective-price">
-    <h5>Final effective price</h5>
-    <div class="price-line"><span>Product price</span><strong>Not connected</strong></div>
-    <div class="price-line"><span>Verified bank discount</span><strong>Not connected</strong></div>
-    <div class="price-line"><span>Verified coupon discount</span><strong>Not connected</strong></div>
-    <div class="price-line price-final"><span>Payable price</span><strong>Cannot calculate yet</strong></div>
-    <div class="offer-expiry">Offer validity / expiry: Not available until a current offer is verified.</div>
-  </div>
-  <div class="offer-filter-note" data-filter-note>Bank filters will show matching verified offers when official offer data is connected. No discount is assumed or estimated.</div>
-<div class="offer-rule">Always check eligible card type, minimum transaction value, maximum discount, EMI conditions and offer expiry at checkout.</div>
-</div>
-<div class="rating-compare">
-<h4>Customer ratings by store</h4>
-<div class="rating-lines">
-<div class="rating-source"><span>Amazon customer rating</span><strong>Not connected</strong><small style="display:block;color:#7b879a;margin-top:4px">Review count: —</small></div>
-<div class="rating-source"><span>Flipkart customer rating</span><strong>Not connected</strong><small style="display:block;color:#7b879a;margin-top:4px">Review count: —</small></div>
-<div class="rating-source"><span>Croma customer rating</span><strong>Not connected</strong><small style="display:block;color:#7b879a;margin-top:4px">Review count: —</small></div>
-<div class="rating-source"><span>Reliance Digital rating</span><strong>Not connected</strong><small style="display:block;color:#7b879a;margin-top:4px">Review count: —</small></div>
-</div>
-<div class="rating-footnote">BestDeal India shows each retailer's own customer rating separately. No combined or calculated BestDeal rating is used. Live ratings, review counts and source links will appear after authorised data integration.</div>
-</div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div><div class="review-actions"><button class="review-btn" type="button" data-review-action="read">Read reviews</button><button class="review-btn" type="button" data-review-action="write">Write a review</button></div><div class="review-count" data-review-count>0 community reviews submitted on this device</div></article>
-<div class="empty" id="empty">No matching demo products. Try another search or choose All products.</div>
+<article class="card" data-name="iphone apple 17 pro mobile smartphone" data-cat="mobiles" data-search="Apple iPhone 17 Pro"><div class="producthead"><div class="emoji">📱</div><div><h3>Apple iPhone 17 Pro</h3><div class="meta">Mobile · Smartphone</div><div class="rating">★ Buyer reviews: not connected</div><span class="tag">Compare retailer offers</span></div></div><div class="pricebox" data-en="Retailer search" data-hi="स्टोर पर खोजें"><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Apple+iPhone+17+Pro" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Apple%20iPhone%2017%20Pro" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
+<article class="card" data-name="samsung galaxy s25 ultra mobile phone" data-cat="mobiles" data-search="Samsung Galaxy S25 Ultra"><div class="producthead"><div class="emoji">📲</div><div><h3>Samsung Galaxy S25 Ultra</h3><div class="meta">Mobile · Smartphone</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Samsung+Galaxy+S25+Ultra" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Samsung%20Galaxy%20S25%20Ultra" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
+<article class="card" data-name="macbook air apple laptop computer" data-cat="computers" data-search="Apple MacBook Air"><div class="producthead"><div class="emoji">💻</div><div><h3>Apple MacBook Air</h3><div class="meta">Laptop · Computer</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Apple+MacBook+Air" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Apple%20MacBook%20Air" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
+<article class="card" data-name="sony wireless headphones earbuds audio" data-cat="audio" data-search="Sony wireless headphones"><div class="producthead"><div class="emoji">🎧</div><div><h3>Sony Wireless Headphones</h3><div class="meta">Audio · Headphones</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Sony+wireless+headphones" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Sony%20wireless%20headphones" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
+<article class="card" data-name="nike running shoes sneakers fashion" data-cat="fashion" data-search="Nike running shoes"><div class="producthead"><div class="emoji">👟</div><div><h3>Nike Running Shoes</h3><div class="meta">Fashion · Footwear</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Nike+running+shoes" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Nike%20running%20shoes" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
+<article class="card" data-name="mixer grinder kitchen appliance home" data-cat="home" data-search="mixer grinder"><div class="producthead"><div class="emoji">🥣</div><div><h3>Mixer Grinder</h3><div class="meta">Home & kitchen · Appliance</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=mixer+grinder" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=mixer%20grinder" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
+<article class="card" data-name="smart tv television electronics home" data-cat="appliances" data-search="smart TV"><div class="producthead"><div class="emoji">📺</div><div><h3>4K Smart TV</h3><div class="meta">Electronics · Television</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=4K+smart+TV" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=4K%20smart%20TV" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
+<article class="card" data-name="face wash sunscreen skincare beauty" data-cat="beauty" data-search="face wash sunscreen"><div class="producthead"><div class="emoji">🧴</div><div><h3>Face Wash & Sunscreen</h3><div class="meta">Beauty · Personal care</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=face+wash+sunscreen" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=face%20wash%20sunscreen" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
+<article class="card" data-name="samsung galaxy s25 samsung galaxy s25 mobile phone" data-cat="mobiles" data-search="Samsung Galaxy S25 mobile phone"><div class="producthead"><div class="emoji">📱</div><div><h3>Samsung Galaxy S25</h3><div class="meta">Mobiles · Product search</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><strong>Search retailers</strong><span class="meta">No live price yet</span></div><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Samsung+Galaxy+S25" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Samsung%20Galaxy%20S25" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
+<article class="card" data-name="google pixel 10 google pixel 10 android smartphone" data-cat="mobiles" data-search="Google Pixel 10 Android smartphone"><div class="producthead"><div class="emoji">📱</div><div><h3>Google Pixel 10</h3><div class="meta">Mobiles · Product search</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><strong>Search retailers</strong><span class="meta">No live price yet</span></div><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Google+Pixel+10" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Google%20Pixel%2010" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
+<article class="card" data-name="oneplus 15 oneplus 15 mobile smartphone" data-cat="mobiles" data-search="OnePlus 15 mobile smartphone"><div class="producthead"><div class="emoji">📱</div><div><h3>OnePlus 15</h3><div class="meta">Mobiles · Product search</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><strong>Search retailers</strong><span class="meta">No live price yet</span></div><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=OnePlus+15" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=OnePlus%2015" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
+<article class="card" data-name="nothing phone 3 nothing phone 3 smartphone" data-cat="mobiles" data-search="Nothing Phone 3 smartphone"><div class="producthead"><div class="emoji">📱</div><div><h3>Nothing Phone 3</h3><div class="meta">Mobiles · Product search</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><strong>Search retailers</strong><span class="meta">No live price yet</span></div><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Nothing+Phone+3" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Nothing%20Phone%203" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
+<article class="card" data-name="redmi note 15 pro redmi note 15 pro mobile" data-cat="mobiles" data-search="Redmi Note 15 Pro mobile"><div class="producthead"><div class="emoji">📱</div><div><h3>Redmi Note 15 Pro</h3><div class="meta">Mobiles · Product search</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><strong>Search retailers</strong><span class="meta">No live price yet</span></div><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Redmi+Note+15+Pro" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Redmi%20Note%2015%20Pro" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
+<article class="card" data-name="vivo v60 vivo v60 smartphone" data-cat="mobiles" data-search="Vivo V60 smartphone"><div class="producthead"><div class="emoji">📱</div><div><h3>Vivo V60</h3><div class="meta">Mobiles · Product search</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><strong>Search retailers</strong><span class="meta">No live price yet</span></div><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Vivo+V60" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Vivo%20V60" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
+<article class="card" data-name="oppo reno 14 oppo reno 14 mobile" data-cat="mobiles" data-search="OPPO Reno 14 mobile"><div class="producthead"><div class="emoji">📱</div><div><h3>OPPO Reno 14</h3><div class="meta">Mobiles · Product search</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><strong>Search retailers</strong><span class="meta">No live price yet</span></div><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=OPPO+Reno+14" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=OPPO%20Reno%2014" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
+<article class="card" data-name="realme gt 7 realme gt 7 smartphone" data-cat="mobiles" data-search="Realme GT 7 smartphone"><div class="producthead"><div class="emoji">📱</div><div><h3>Realme GT 7</h3><div class="meta">Mobiles · Product search</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><strong>Search retailers</strong><span class="meta">No live price yet</span></div><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Realme+GT+7" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Realme%20GT%207" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
+<article class="card" data-name="hp pavilion laptop hp pavilion laptop" data-cat="computers" data-search="HP Pavilion laptop"><div class="producthead"><div class="emoji">💻</div><div><h3>HP Pavilion Laptop</h3><div class="meta">Computers · Product search</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><strong>Search retailers</strong><span class="meta">No live price yet</span></div><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=HP+Pavilion+Laptop" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=HP%20Pavilion%20Laptop" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
+<article class="card" data-name="dell inspiron laptop dell inspiron laptop" data-cat="computers" data-search="Dell Inspiron laptop"><div class="producthead"><div class="emoji">💻</div><div><h3>Dell Inspiron Laptop</h3><div class="meta">Computers · Product search</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><strong>Search retailers</strong><span class="meta">No live price yet</span></div><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Dell+Inspiron+Laptop" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Dell%20Inspiron%20Laptop" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
+<article class="card" data-name="lenovo ideapad slim lenovo ideapad slim laptop" data-cat="computers" data-search="Lenovo IdeaPad Slim laptop"><div class="producthead"><div class="emoji">💻</div><div><h3>Lenovo IdeaPad Slim</h3><div class="meta">Computers · Product search</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><strong>Search retailers</strong><span class="meta">No live price yet</span></div><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Lenovo+IdeaPad+Slim" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Lenovo%20IdeaPad%20Slim" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
+<article class="card" data-name="asus vivobook asus vivobook laptop" data-cat="computers" data-search="ASUS Vivobook laptop"><div class="producthead"><div class="emoji">💻</div><div><h3>ASUS Vivobook</h3><div class="meta">Computers · Product search</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><strong>Search retailers</strong><span class="meta">No live price yet</span></div><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=ASUS+Vivobook" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=ASUS%20Vivobook" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
+<article class="card" data-name="macbook air m4 apple macbook air m4" data-cat="computers" data-search="Apple MacBook Air M4"><div class="producthead"><div class="emoji">💻</div><div><h3>MacBook Air M4</h3><div class="meta">Computers · Product search</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><strong>Search retailers</strong><span class="meta">No live price yet</span></div><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=MacBook+Air+M4" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=MacBook%20Air%20M4" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
+<article class="card" data-name="ipad air apple ipad air tablet" data-cat="computers" data-search="Apple iPad Air tablet"><div class="producthead"><div class="emoji">📲</div><div><h3>iPad Air</h3><div class="meta">Computers · Product search</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><strong>Search retailers</strong><span class="meta">No live price yet</span></div><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=iPad+Air" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=iPad%20Air" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
+<article class="card" data-name="samsung galaxy tab samsung galaxy tab tablet" data-cat="computers" data-search="Samsung Galaxy Tab tablet"><div class="producthead"><div class="emoji">📲</div><div><h3>Samsung Galaxy Tab</h3><div class="meta">Computers · Product search</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><strong>Search retailers</strong><span class="meta">No live price yet</span></div><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Samsung+Galaxy+Tab" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Samsung%20Galaxy%20Tab" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
+<article class="card" data-name="apple airpods pro apple airpods pro earbuds" data-cat="audio" data-search="Apple AirPods Pro earbuds"><div class="producthead"><div class="emoji">🎧</div><div><h3>Apple AirPods Pro</h3><div class="meta">Audio · Product search</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><strong>Search retailers</strong><span class="meta">No live price yet</span></div><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Apple+AirPods+Pro" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Apple%20AirPods%20Pro" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
+<article class="card" data-name="boat airdopes boat airdopes earbuds" data-cat="audio" data-search="boAt Airdopes earbuds"><div class="producthead"><div class="emoji">🎧</div><div><h3>boAt Airdopes</h3><div class="meta">Audio · Product search</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><strong>Search retailers</strong><span class="meta">No live price yet</span></div><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=boAt+Airdopes" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=boAt%20Airdopes" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
+<article class="card" data-name="sony wh-1000xm6 headphones sony wireless headphones" data-cat="audio" data-search="Sony wireless headphones"><div class="producthead"><div class="emoji">🎧</div><div><h3>Sony WH-1000XM6 Headphones</h3><div class="meta">Audio · Product search</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><strong>Search retailers</strong><span class="meta">No live price yet</span></div><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Sony+WH-1000XM6+Headphones" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Sony%20WH-1000XM6%20Headphones" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
+<article class="card" data-name="jbl bluetooth speaker jbl bluetooth speaker" data-cat="audio" data-search="JBL Bluetooth speaker"><div class="producthead"><div class="emoji">🔊</div><div><h3>JBL Bluetooth Speaker</h3><div class="meta">Audio · Product search</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><strong>Search retailers</strong><span class="meta">No live price yet</span></div><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=JBL+Bluetooth+Speaker" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=JBL%20Bluetooth%20Speaker" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
+<article class="card" data-name="samsung soundbar samsung soundbar" data-cat="audio" data-search="Samsung soundbar"><div class="producthead"><div class="emoji">🔊</div><div><h3>Samsung Soundbar</h3><div class="meta">Audio · Product search</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><strong>Search retailers</strong><span class="meta">No live price yet</span></div><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Samsung+Soundbar" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Samsung%20Soundbar" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
+<article class="card" data-name="adidas running shoes adidas running shoes" data-cat="fashion" data-search="Adidas running shoes"><div class="producthead"><div class="emoji">👟</div><div><h3>Adidas Running Shoes</h3><div class="meta">Fashion · Product search</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><strong>Search retailers</strong><span class="meta">No live price yet</span></div><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Adidas+Running+Shoes" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Adidas%20Running%20Shoes" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Myntra</span><a href="https://www.myntra.com/adidas-running-shoes" target="_blank" rel="noopener">Find item ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
+<article class="card" data-name="puma sneakers puma sneakers" data-cat="fashion" data-search="Puma sneakers"><div class="producthead"><div class="emoji">👟</div><div><h3>Puma Sneakers</h3><div class="meta">Fashion · Product search</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><strong>Search retailers</strong><span class="meta">No live price yet</span></div><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Puma+Sneakers" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Puma%20Sneakers" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Myntra</span><a href="https://www.myntra.com/puma-sneakers" target="_blank" rel="noopener">Find item ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
+<article class="card" data-name="men casual shirt men casual shirt" data-cat="fashion" data-search="Men casual shirt"><div class="producthead"><div class="emoji">👕</div><div><h3>Men Casual Shirt</h3><div class="meta">Fashion · Product search</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><strong>Search retailers</strong><span class="meta">No live price yet</span></div><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Men+Casual+Shirt" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Men%20Casual%20Shirt" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Myntra</span><a href="https://www.myntra.com/men-casual-shirt" target="_blank" rel="noopener">Find item ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
+<article class="card" data-name="women kurti women kurti" data-cat="fashion" data-search="Women kurti"><div class="producthead"><div class="emoji">👗</div><div><h3>Women Kurti</h3><div class="meta">Fashion · Product search</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><strong>Search retailers</strong><span class="meta">No live price yet</span></div><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Women+Kurti" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Women%20Kurti" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Myntra</span><a href="https://www.myntra.com/women-kurti" target="_blank" rel="noopener">Find item ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
+<article class="card" data-name="women saree women saree" data-cat="fashion" data-search="Women saree"><div class="producthead"><div class="emoji">🥻</div><div><h3>Women Saree</h3><div class="meta">Fashion · Product search</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><strong>Search retailers</strong><span class="meta">No live price yet</span></div><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Women+Saree" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Women%20Saree" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Myntra</span><a href="https://www.myntra.com/women-saree" target="_blank" rel="noopener">Find item ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
+<article class="card" data-name="men jeans men jeans" data-cat="fashion" data-search="Men jeans"><div class="producthead"><div class="emoji">👖</div><div><h3>Men Jeans</h3><div class="meta">Fashion · Product search</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><strong>Search retailers</strong><span class="meta">No live price yet</span></div><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Men+Jeans" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Men%20Jeans" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Myntra</span><a href="https://www.myntra.com/men-jeans" target="_blank" rel="noopener">Find item ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
+<article class="card" data-name="women handbag women handbag" data-cat="fashion" data-search="Women handbag"><div class="producthead"><div class="emoji">👜</div><div><h3>Women Handbag</h3><div class="meta">Fashion · Product search</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><strong>Search retailers</strong><span class="meta">No live price yet</span></div><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Women+Handbag" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Women%20Handbag" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Myntra</span><a href="https://www.myntra.com/women-handbag" target="_blank" rel="noopener">Find item ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
+<article class="card" data-name="wrist watch wrist watch" data-cat="fashion" data-search="Wrist watch"><div class="producthead"><div class="emoji">⌚</div><div><h3>Wrist Watch</h3><div class="meta">Fashion · Product search</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><strong>Search retailers</strong><span class="meta">No live price yet</span></div><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Wrist+Watch" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Wrist%20Watch" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Myntra</span><a href="https://www.myntra.com/wrist-watch" target="_blank" rel="noopener">Find item ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
+<article class="card" data-name="prestige pressure cooker prestige pressure cooker" data-cat="home" data-search="Prestige pressure cooker"><div class="producthead"><div class="emoji">🍲</div><div><h3>Prestige Pressure Cooker</h3><div class="meta">Home · Product search</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><strong>Search retailers</strong><span class="meta">No live price yet</span></div><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Prestige+Pressure+Cooker" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Prestige%20Pressure%20Cooker" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
+<article class="card" data-name="milton water bottle milton water bottle" data-cat="home" data-search="Milton water bottle"><div class="producthead"><div class="emoji">🧴</div><div><h3>Milton Water Bottle</h3><div class="meta">Home · Product search</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><strong>Search retailers</strong><span class="meta">No live price yet</span></div><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Milton+Water+Bottle" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Milton%20Water%20Bottle" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
+<article class="card" data-name="wakefit mattress wakefit mattress" data-cat="home" data-search="Wakefit mattress"><div class="producthead"><div class="emoji">🛏️</div><div><h3>Wakefit Mattress</h3><div class="meta">Home · Product search</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><strong>Search retailers</strong><span class="meta">No live price yet</span></div><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Wakefit+Mattress" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Wakefit%20Mattress" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
+<article class="card" data-name="ikea study table study table furniture" data-cat="home" data-search="Study table furniture"><div class="producthead"><div class="emoji">🪑</div><div><h3>IKEA Study Table</h3><div class="meta">Home · Product search</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><strong>Search retailers</strong><span class="meta">No live price yet</span></div><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=IKEA+Study+Table" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=IKEA%20Study%20Table" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
+<article class="card" data-name="bedsheet set cotton bedsheet set" data-cat="home" data-search="Cotton bedsheet set"><div class="producthead"><div class="emoji">🛏️</div><div><h3>Bedsheet Set</h3><div class="meta">Home · Product search</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><strong>Search retailers</strong><span class="meta">No live price yet</span></div><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Bedsheet+Set" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Bedsheet%20Set" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
+<article class="card" data-name="dinner set dinner set crockery" data-cat="home" data-search="Dinner set crockery"><div class="producthead"><div class="emoji">🍽️</div><div><h3>Dinner Set</h3><div class="meta">Home · Product search</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><strong>Search retailers</strong><span class="meta">No live price yet</span></div><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Dinner+Set" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Dinner%20Set" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
+<article class="card" data-name="philips air fryer philips air fryer" data-cat="appliances" data-search="Philips air fryer"><div class="producthead"><div class="emoji">🍟</div><div><h3>Philips Air Fryer</h3><div class="meta">Appliances · Product search</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><strong>Search retailers</strong><span class="meta">No live price yet</span></div><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Philips+Air+Fryer" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Philips%20Air%20Fryer" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
+<article class="card" data-name="lg washing machine lg washing machine" data-cat="appliances" data-search="LG washing machine"><div class="producthead"><div class="emoji">🧺</div><div><h3>LG Washing Machine</h3><div class="meta">Appliances · Product search</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><strong>Search retailers</strong><span class="meta">No live price yet</span></div><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=LG+Washing+Machine" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=LG%20Washing%20Machine" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
+<article class="card" data-name="samsung refrigerator samsung refrigerator" data-cat="appliances" data-search="Samsung refrigerator"><div class="producthead"><div class="emoji">🧊</div><div><h3>Samsung Refrigerator</h3><div class="meta">Appliances · Product search</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><strong>Search retailers</strong><span class="meta">No live price yet</span></div><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Samsung+Refrigerator" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Samsung%20Refrigerator" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
+<article class="card" data-name="dyson vacuum cleaner dyson vacuum cleaner" data-cat="appliances" data-search="Dyson vacuum cleaner"><div class="producthead"><div class="emoji">🧹</div><div><h3>Dyson Vacuum Cleaner</h3><div class="meta">Appliances · Product search</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><strong>Search retailers</strong><span class="meta">No live price yet</span></div><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Dyson+Vacuum+Cleaner" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Dyson%20Vacuum%20Cleaner" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
+<article class="card" data-name="ifb microwave oven ifb microwave oven" data-cat="appliances" data-search="IFB microwave oven"><div class="producthead"><div class="emoji">♨️</div><div><h3>IFB Microwave Oven</h3><div class="meta">Appliances · Product search</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><strong>Search retailers</strong><span class="meta">No live price yet</span></div><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=IFB+Microwave+Oven" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=IFB%20Microwave%20Oven" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
+<article class="card" data-name="voltas split ac voltas split air conditioner" data-cat="appliances" data-search="Voltas split air conditioner"><div class="producthead"><div class="emoji">❄️</div><div><h3>Voltas Split AC</h3><div class="meta">Appliances · Product search</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><strong>Search retailers</strong><span class="meta">No live price yet</span></div><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Voltas+Split+AC" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Voltas%20Split%20AC" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
+<article class="card" data-name="crompton ceiling fan crompton ceiling fan" data-cat="appliances" data-search="Crompton ceiling fan"><div class="producthead"><div class="emoji">🌀</div><div><h3>Crompton Ceiling Fan</h3><div class="meta">Appliances · Product search</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><strong>Search retailers</strong><span class="meta">No live price yet</span></div><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Crompton+Ceiling+Fan" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Crompton%20Ceiling%20Fan" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
+<article class="card" data-name="cetaphil face wash cetaphil face wash" data-cat="beauty" data-search="Cetaphil face wash"><div class="producthead"><div class="emoji">🧴</div><div><h3>Cetaphil Face Wash</h3><div class="meta">Beauty · Product search</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><strong>Search retailers</strong><span class="meta">No live price yet</span></div><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Cetaphil+Face+Wash" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Cetaphil%20Face%20Wash" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
+<article class="card" data-name="minimalist sunscreen minimalist sunscreen" data-cat="beauty" data-search="Minimalist sunscreen"><div class="producthead"><div class="emoji">🧴</div><div><h3>Minimalist Sunscreen</h3><div class="meta">Beauty · Product search</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><strong>Search retailers</strong><span class="meta">No live price yet</span></div><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Minimalist+Sunscreen" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Minimalist%20Sunscreen" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
+<article class="card" data-name="lakme lipstick lakme lipstick" data-cat="beauty" data-search="Lakme lipstick"><div class="producthead"><div class="emoji">💄</div><div><h3>Lakme Lipstick</h3><div class="meta">Beauty · Product search</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><strong>Search retailers</strong><span class="meta">No live price yet</span></div><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Lakme+Lipstick" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Lakme%20Lipstick" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
+<article class="card" data-name="mamaearth shampoo mamaearth shampoo" data-cat="beauty" data-search="Mamaearth shampoo"><div class="producthead"><div class="emoji">🧴</div><div><h3>Mamaearth Shampoo</h3><div class="meta">Beauty · Product search</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><strong>Search retailers</strong><span class="meta">No live price yet</span></div><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Mamaearth+Shampoo" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Mamaearth%20Shampoo" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
+<article class="card" data-name="maybelline mascara maybelline mascara" data-cat="beauty" data-search="Maybelline mascara"><div class="producthead"><div class="emoji">💄</div><div><h3>Maybelline Mascara</h3><div class="meta">Beauty · Product search</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><strong>Search retailers</strong><span class="meta">No live price yet</span></div><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Maybelline+Mascara" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Maybelline%20Mascara" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
+<article class="card" data-name="protein powder protein powder fitness" data-cat="fitness" data-search="Protein powder fitness"><div class="producthead"><div class="emoji">🥤</div><div><h3>Protein Powder</h3><div class="meta">Fitness · Product search</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><strong>Search retailers</strong><span class="meta">No live price yet</span></div><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Protein+Powder" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Protein%20Powder" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
+<article class="card" data-name="yoga mat yoga mat" data-cat="fitness" data-search="Yoga mat"><div class="producthead"><div class="emoji">🧘</div><div><h3>Yoga Mat</h3><div class="meta">Fitness · Product search</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><strong>Search retailers</strong><span class="meta">No live price yet</span></div><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Yoga+Mat" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Yoga%20Mat" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
+<article class="card" data-name="dumbbell set dumbbell set" data-cat="fitness" data-search="Dumbbell set"><div class="producthead"><div class="emoji">🏋️</div><div><h3>Dumbbell Set</h3><div class="meta">Fitness · Product search</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><strong>Search retailers</strong><span class="meta">No live price yet</span></div><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Dumbbell+Set" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Dumbbell%20Set" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
+<article class="card" data-name="cricket bat cricket bat" data-cat="fitness" data-search="Cricket bat"><div class="producthead"><div class="emoji">🏏</div><div><h3>Cricket Bat</h3><div class="meta">Fitness · Product search</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><strong>Search retailers</strong><span class="meta">No live price yet</span></div><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Cricket+Bat" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Cricket%20Bat" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
+<article class="card" data-name="football football sports" data-cat="fitness" data-search="Football sports"><div class="producthead"><div class="emoji">⚽</div><div><h3>Football</h3><div class="meta">Fitness · Product search</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><strong>Search retailers</strong><span class="meta">No live price yet</span></div><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Football" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Football" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
+<article class="card" data-name="lego building set lego building toy set" data-cat="toys" data-search="LEGO building toy set"><div class="producthead"><div class="emoji">🧸</div><div><h3>LEGO Building Set</h3><div class="meta">Toys · Product search</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><strong>Search retailers</strong><span class="meta">No live price yet</span></div><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=LEGO+Building+Set" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=LEGO%20Building%20Set" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
+<article class="card" data-name="remote control car remote control toy car" data-cat="toys" data-search="Remote control toy car"><div class="producthead"><div class="emoji">🚗</div><div><h3>Remote Control Car</h3><div class="meta">Toys · Product search</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><strong>Search retailers</strong><span class="meta">No live price yet</span></div><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Remote+Control+Car" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Remote%20Control%20Car" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
+<article class="card" data-name="board games family board games" data-cat="toys" data-search="Family board games"><div class="producthead"><div class="emoji">🎲</div><div><h3>Board Games</h3><div class="meta">Toys · Product search</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><strong>Search retailers</strong><span class="meta">No live price yet</span></div><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Board+Games" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Board%20Games" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
+<article class="card" data-name="baby diapers baby diapers" data-cat="baby" data-search="Baby diapers"><div class="producthead"><div class="emoji">🍼</div><div><h3>Baby Diapers</h3><div class="meta">Baby · Product search</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><strong>Search retailers</strong><span class="meta">No live price yet</span></div><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Baby+Diapers" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Baby%20Diapers" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
+<article class="card" data-name="baby stroller baby stroller" data-cat="baby" data-search="Baby stroller"><div class="producthead"><div class="emoji">👶</div><div><h3>Baby Stroller</h3><div class="meta">Baby · Product search</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><strong>Search retailers</strong><span class="meta">No live price yet</span></div><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Baby+Stroller" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Baby%20Stroller" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
+<article class="card" data-name="baby care kit baby care kit" data-cat="baby" data-search="Baby care kit"><div class="producthead"><div class="emoji">🧸</div><div><h3>Baby Care Kit</h3><div class="meta">Baby · Product search</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><strong>Search retailers</strong><span class="meta">No live price yet</span></div><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Baby+Care+Kit" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Baby%20Care%20Kit" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
+<article class="card" data-name="fiction books fiction books" data-cat="books" data-search="Fiction books"><div class="producthead"><div class="emoji">📚</div><div><h3>Fiction Books</h3><div class="meta">Books · Product search</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><strong>Search retailers</strong><span class="meta">No live price yet</span></div><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Fiction+Books" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Fiction%20Books" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
+<article class="card" data-name="competitive exam books competitive exam preparation books" data-cat="books" data-search="Competitive exam preparation books"><div class="producthead"><div class="emoji">📚</div><div><h3>Competitive Exam Books</h3><div class="meta">Books · Product search</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><strong>Search retailers</strong><span class="meta">No live price yet</span></div><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Competitive+Exam+Books" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Competitive%20Exam%20Books" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
+<article class="card" data-name="school backpack school backpack" data-cat="books" data-search="School backpack"><div class="producthead"><div class="emoji">🎒</div><div><h3>School Backpack</h3><div class="meta">Books · Product search</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><strong>Search retailers</strong><span class="meta">No live price yet</span></div><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=School+Backpack" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=School%20Backpack" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
+<article class="card" data-name="cooking oil cooking oil grocery" data-cat="grocery" data-search="Cooking oil grocery"><div class="producthead"><div class="emoji">🛒</div><div><h3>Cooking Oil</h3><div class="meta">Grocery · Product search</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><strong>Search retailers</strong><span class="meta">No live price yet</span></div><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Cooking+Oil" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Cooking%20Oil" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
+<article class="card" data-name="dry fruits dry fruits almonds cashews" data-cat="grocery" data-search="Dry fruits almonds cashews"><div class="producthead"><div class="emoji">🥜</div><div><h3>Dry Fruits</h3><div class="meta">Grocery · Product search</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><strong>Search retailers</strong><span class="meta">No live price yet</span></div><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Dry+Fruits" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Dry%20Fruits" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
+<article class="card" data-name="coffee powder coffee powder" data-cat="grocery" data-search="Coffee powder"><div class="producthead"><div class="emoji">☕</div><div><h3>Coffee Powder</h3><div class="meta">Grocery · Product search</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><strong>Search retailers</strong><span class="meta">No live price yet</span></div><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Coffee+Powder" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Coffee%20Powder" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
+<article class="card" data-name="rice 5 kg rice 5 kg" data-cat="grocery" data-search="Rice 5 kg"><div class="producthead"><div class="emoji">🍚</div><div><h3>Rice 5 kg</h3><div class="meta">Grocery · Product search</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><strong>Search retailers</strong><span class="meta">No live price yet</span></div><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Rice+5+kg" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Rice%205%20kg" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
+<article class="card" data-name="pet food pet food" data-cat="grocery" data-search="Pet food"><div class="producthead"><div class="emoji">🐾</div><div><h3>Pet Food</h3><div class="meta">Grocery · Product search</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><strong>Search retailers</strong><span class="meta">No live price yet</span></div><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Pet+Food" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Pet%20Food" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div></article>
+<div class="empty" id="empty"><div id="emptyMessage">No matching products in the starter catalogue.</div><div id="externalSearch" class="external-search"></div></div>
 </div>
 <div class="note"><b>Important — demo version:</b> This website currently uses sample catalogue entries and retailer search links. Live prices, automatic discount calculations and verified customer reviews are not connected yet. These are planned features and will be added only through permitted retailer/affiliate APIs or authorised data sources. Never treat sample content as real price or review data.</div>
 
@@ -547,160 +143,55 @@ footer{background:var(--navy);color:#cbd5e8;padding:27px max(5%,calc((100% - 116
 <section style="margin-top:36px"><div class="sectionhead"><div><h2 data-en="The BestDeal promise" data-hi="BestDeal का वादा">The BestDeal promise</h2><p data-en="A useful buying guide, not just a list of the cheapest prices." data-hi="सिर्फ सबसे कम कीमत नहीं, बल्कि सही खरीदारी में मदद।">A useful buying guide, not just a list of the cheapest prices.</p></div></div><div class="features"><div class="feature"><div class="ico">⚖️</div><h3 data-en="Compare the full deal" data-mr="संपूर्ण ऑफरची तुलना करा" data-hi="पूरी डील की तुलना">Compare the full deal</h3><p data-en="Consider price, seller, delivery, warranty and return policy — not only the discount." data-mr="फक्त डिस्काउंट नाही, तर किंमत, विक्रेता, डिलिव्हरी, वॉरंटी आणि रिटर्न पॉलिसीही तपासा." data-hi="सिर्फ छूट नहीं, कीमत, विक्रेता, डिलीवरी, वारंटी और रिटर्न पॉलिसी भी देखें।">Consider price, seller, delivery, warranty and return policy — not only the discount.</p></div><div class="feature"><div class="ico">🛡️</div><h3 data-en="Trust real buyer feedback" data-mr="खरेदीदारांच्या खऱ्या अभिप्रायावर विश्वास ठेवा" data-hi="असली खरीदारों की राय">Trust real buyer feedback</h3><p data-en="Future ratings will be sourced from authorised review feeds and clearly labelled." data-mr="पुढील रेटिंग अधिकृत रिव्ह्यू स्रोतांमधून घेतली जातील आणि स्पष्टपणे दाखवली जातील." data-hi="भविष्य की रेटिंग अधिकृत स्रोतों से ली जाएगी और साफ तौर पर दिखाई जाएगी।">Future ratings will be sourced from authorised review feeds and clearly labelled.</p></div><div class="feature"><div class="ico">↗️</div><h3 data-en="Buy at the retailer" data-mr="विक्रेत्याकडून खरेदी करा" data-hi="स्टोर से सीधे खरीदें">Buy at the retailer</h3><p data-en="Choose a retailer and complete your purchase on its own website. BestDeal does not collect payments." data-mr="विक्रेता निवडा आणि त्याच्या वेबसाइटवर खरेदी पूर्ण करा. BestDeal पेमेंट स्वीकारत नाही." data-hi="स्टोर चुनें और उसकी वेबसाइट पर खरीदारी पूरी करें। BestDeal भुगतान नहीं लेता।">Choose a retailer and complete your purchase on its own website. BestDeal does not collect payments.</p></div></div></section>
 </main>
 <footer><strong>BestDeal India</strong><br><span data-en="An independent product discovery prototype. Retailer names and trademarks belong to their respective owners. BestDeal India is not affiliated with or endorsed by Amazon, Flipkart or other retailers." data-mr="हे स्वतंत्र प्रॉडक्ट शोध आणि तुलना करण्याचे प्रोटोटाइप आहे. विक्रेत्यांची नावे आणि ट्रेडमार्क त्यांच्या संबंधित मालकांचे आहेत. BestDeal India चा Amazon, Flipkart किंवा इतर विक्रेत्यांशी अधिकृत संबंध नाही." data-hi="यह एक स्वतंत्र प्रोडक्ट तुलना प्रोटोटाइप है। सभी स्टोर के नाम और ट्रेडमार्क उनके संबंधित मालिकों के हैं। BestDeal India का Amazon, Flipkart या अन्य स्टोर से कोई आधिकारिक संबंध नहीं है।">An independent product discovery prototype. Retailer names and trademarks belong to their respective owners. BestDeal India is not affiliated with or endorsed by Amazon, Flipkart or other retailers.</span><br><br>© 2026 BestDeal India · <span data-en="Free starter website — no paid server or database required." data-mr="मोफत सुरुवातीची वेबसाइट — सशुल्क सर्व्हर किंवा डेटाबेसची गरज नाही." data-hi="शुरुआती वेबसाइट मुफ्त है — पेड सर्वर या डेटाबेस की जरूरत नहीं।">Free starter website — no paid server or database required.</span></footer>
-
-
-<div class="product-detail-modal" id="productDetailModal" role="dialog" aria-modal="true" aria-labelledby="productDetailTitle">
-  <div class="product-detail-panel">
-    <div class="product-detail-top">
-      <h2 class="product-detail-title" id="productDetailTitle">Product details</h2>
-      <button class="product-detail-close" type="button" id="closeProductDetail" aria-label="Close">×</button>
-    </div>
-    <div id="productDetailBody"></div>
-  </div>
-</div>
-
-<div class="review-modal" id="reviewModal" role="dialog" aria-modal="true" aria-labelledby="reviewModalTitle">
-  <div class="review-panel">
-    <button class="review-close" type="button" id="closeReview" aria-label="Close">×</button>
-    <h2 id="reviewModalTitle">Customer reviews</h2>
-    <p id="reviewProductName"></p>
-    <div class="review-warning">Reviews submitted here are saved only in this browser on this device. They are not yet shared with other visitors or independently verified as purchases. Do not enter personal or sensitive information.</div>
-    <div id="reviewList" style="margin-top:12px"></div>
-    <form id="reviewForm">
-      <label for="reviewerName">Your display name</label>
-      <input id="reviewerName" maxlength="40" placeholder="e.g. Rahul" required>
-      <label>Rating</label>
-      <div class="star-picker" id="starPicker" aria-label="Choose a rating">
-        <button type="button" data-star="1" aria-label="1 star">★</button><button type="button" data-star="2" aria-label="2 stars">★</button><button type="button" data-star="3" aria-label="3 stars">★</button><button type="button" data-star="4" aria-label="4 stars">★</button><button type="button" data-star="5" aria-label="5 stars">★</button>
-      </div>
-      <label for="reviewText">Your product experience</label>
-      <textarea id="reviewText" maxlength="700" placeholder="Share what you liked or disliked..." required></textarea>
-      <button class="review-submit" type="submit">Submit review</button>
-    </form>
-  </div>
-</div>
-
 <script>
+// Google Analytics 4: add your Measurement ID (G-XXXXXXXXXX) after creating a GA4 property.
+// Tracking remains disabled until a real Measurement ID is entered.
+const GA_MEASUREMENT_ID = 'G-XXXXXXXXXX';
+if (/^G-[A-Z0-9]+$/.test(GA_MEASUREMENT_ID) && GA_MEASUREMENT_ID !== 'G-XXXXXXXXXX') {
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function(){dataLayer.push(arguments);};
+  gtag('js', new Date());
+  gtag('config', GA_MEASUREMENT_ID);
+  const gaScript = document.createElement('script');
+  gaScript.async = true;
+  gaScript.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(GA_MEASUREMENT_ID);
+  document.head.appendChild(gaScript);
+}
+function trackEvent(name, params) {
+  if (typeof window.gtag === 'function') window.gtag('event', name, params);
+}
 const form=document.getElementById('searchForm'),input=document.getElementById('query'),cards=[...document.querySelectorAll('.card[data-name]')],empty=document.getElementById('empty'),title=document.getElementById('resultTitle');let category='all',lang='en';
-function filter(){const q=input.value.trim().toLowerCase();let count=0;cards.forEach(c=>{const terms=(c.dataset.name+' '+c.dataset.search+' '+c.innerText).toLowerCase();const ok=(category==='all'||c.dataset.cat===category)&&(!q||terms.includes(q));c.style.display=ok?'flex':'none';if(ok)count++});empty.style.display=count?'none':'block';title.textContent=q?(lang==='en'?'Search results for “'+input.value.trim()+'”':lang==='hi'?'“'+input.value.trim()+'” के लिए परिणाम':'“'+input.value.trim()+'” साठी शोध परिणाम'):(lang==='en'?'Explore popular products':lang==='hi'?'लोकप्रिय प्रोडक्ट देखें':'लोकप्रिय प्रॉडक्ट्स पाहा')}
-form.addEventListener('submit',e=>{e.preventDefault();filter();document.getElementById('results').scrollIntoView({behavior:'smooth',block:'start'})});
+// Retailer directory: search links only. Prices/stock/ratings are not fetched or invented.
+const retailers=[
+  {name:'Amazon',url:q=>'https://www.amazon.in/s?k='+encodeURIComponent(q)},
+  {name:'Flipkart',url:q=>'https://www.flipkart.com/search?q='+encodeURIComponent(q)},
+  {name:'Meesho',url:q=>'https://www.meesho.com/search?q='+encodeURIComponent(q)},
+  {name:'Shopsy',url:q=>'https://www.shopsy.in/search?q='+encodeURIComponent(q)},
+  {name:'Snapdeal',url:q=>'https://www.snapdeal.com/search?keyword='+encodeURIComponent(q)},
+  {name:'Tata CLiQ',url:q=>'https://www.tatacliq.com/search/?searchCategory=all&text='+encodeURIComponent(q)},
+  {name:'JioMart',url:q=>'https://www.jiomart.com/search/'+encodeURIComponent(q)},
+  {name:'Myntra',url:q=>'https://www.myntra.com/'+encodeURIComponent(q).replace(/%20/g,'-')},
+  {name:'AJIO',url:q=>'https://www.ajio.com/search/?text='+encodeURIComponent(q)},
+  {name:'Nykaa',url:q=>'https://www.nykaa.com/search/result/?q='+encodeURIComponent(q)},
+  {name:'Purplle',url:q=>'https://www.purplle.com/search?q='+encodeURIComponent(q)},
+  {name:'Croma',url:q=>'https://www.croma.com/searchB?q='+encodeURIComponent(q)},
+  {name:'Reliance Digital',url:q=>'https://www.reliancedigital.in/search?q='+encodeURIComponent(q)},
+  {name:'Vijay Sales',url:q=>'https://www.vijaysales.com/search/'+encodeURIComponent(q)},
+  {name:'BigBasket',url:q=>'https://www.bigbasket.com/ps/?q='+encodeURIComponent(q)},
+  {name:'FirstCry',url:q=>'https://www.firstcry.com/search?q='+encodeURIComponent(q)},
+  {name:'Pepperfry',url:q=>'https://www.pepperfry.com/site_product/search?q='+encodeURIComponent(q)},
+  {name:'Lenskart',url:q=>'https://www.lenskart.com/search?q='+encodeURIComponent(q)},
+  {name:'Decathlon',url:q=>'https://www.decathlon.in/search?query='+encodeURIComponent(q)},
+  {name:'IndiaMART',url:q=>'https://dir.indiamart.com/search.mp?ss='+encodeURIComponent(q)}
+];
+function retailerLinks(query,container){container.innerHTML='';retailers.forEach(store=>{const a=document.createElement('a');a.href=store.url(query);a.target='_blank';a.rel='noopener noreferrer';a.textContent=store.name+' ↗';a.dataset.store=store.name;container.appendChild(a)});}
+// Give every starter product links to search the same item across the retailer directory.
+cards.forEach(card=>{const box=card.querySelector('.pricebox');if(!box)return;const q=card.dataset.search||card.querySelector('h3')?.textContent||card.dataset.name;box.innerHTML='<div class="store"><strong>Search this product on stores</strong><span class="meta">No live price feed</span></div>';const list=document.createElement('div');list.className='external-search';retailerLinks(q,list);box.appendChild(list)});
+
+function filter(){const raw=input.value.trim(),q=raw.toLowerCase();let count=0;cards.forEach(c=>{const terms=(c.dataset.name+' '+c.dataset.search+' '+c.querySelector('h3')?.textContent).toLowerCase();const ok=(category==='all'||c.dataset.cat===category)&&(!q||terms.includes(q));c.style.display=ok?'flex':'none';if(ok)count++});empty.style.display=count?'none':'block';document.getElementById('emptyMessage').textContent=raw?(lang==='mr'?'“'+raw+'” साठी नमुना कॅटलॉगमध्ये उत्पादन सापडले नाही. खालील स्टोअर्सवर हा शोध सुरू ठेवा.':lang==='hi'?'“'+raw+'” कैटलॉग में नहीं मिला। नीचे दिए गए स्टोर पर खोज जारी रखें.':'No catalogue match for “'+raw+'”. Continue your search on these stores:'):(lang==='mr'?'कृपया प्रॉडक्ट शोधा किंवा दुसरी श्रेणी निवडा.':lang==='hi'?'कृपया कोई प्रोडक्ट खोजें या दूसरी श्रेणी चुनें।':'Try a product search or choose another category.');retailerLinks(raw||'popular products',document.getElementById('externalSearch'));title.textContent=q?(lang==='en'?'Search results for “'+raw+'”':lang==='hi'?'“'+raw+'” के लिए परिणाम':'“'+raw+'” साठी शोध परिणाम'):(lang==='en'?'Explore popular products':lang==='hi'?'लोकप्रिय प्रोडक्ट देखें':'लोकप्रिय प्रॉडक्ट्स पाहा')}
+form.addEventListener('submit',e=>{e.preventDefault();filter();const searchTerm=input.value.trim();const resultCount=cards.filter(c=>c.style.display!=='none').length;if(searchTerm)trackEvent('search',{search_term:searchTerm,result_count:resultCount,category:category});document.getElementById('results').scrollIntoView({behavior:'smooth',block:'start'})});
+document.addEventListener('click',e=>{const link=e.target.closest('.store a,.external-search a');if(!link)return;const store=link.dataset.store||link.closest('.store')?.querySelector('span')?.textContent?.trim()||'unknown';trackEvent('retailer_click',{retailer:store,destination_url:link.href,search_term:input.value.trim()||'(none)'});});
 document.querySelectorAll('.chip').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.chip').forEach(x=>x.classList.remove('active'));b.classList.add('active');category=b.dataset.cat;filter()}));
 document.getElementById('languageSelect').addEventListener('change',(e)=>{lang=e.target.value;document.documentElement.lang=lang;document.querySelectorAll('[data-en][data-hi]').forEach(el=>{if(el.dataset[lang]) el.textContent=el.dataset[lang]});input.placeholder=lang==='en'?'Search mobiles, fashion, groceries, appliances…':lang==='hi'?'मोबाइल, फैशन, किराना, उपकरण खोजें…':'मोबाईल, फॅशन, किराणा, उपकरणे शोधा…';document.querySelectorAll('.store a').forEach(a=>a.textContent=lang==='en'?'Find price ↗':lang==='hi'?'कीमत देखें ↗':'किंमत पाहा ↗');filter()});
-
-
-// Open a dedicated product page-style panel when a visitor taps a product heading/image.
-const productDetailModal=document.getElementById('productDetailModal');
-const productDetailBody=document.getElementById('productDetailBody');
-function openProductDetails(card){
-  const name=card.querySelector('h3')?.textContent||'Product details';
-  document.getElementById('productDetailTitle').textContent=name;
-  productDetailBody.replaceChildren();
-  const head=card.querySelector('.producthead');
-  const price=card.querySelector('.pricebox');
-  const ratings=card.querySelector('.rating-compare');
-  const offers=card.querySelector('[data-offers]');
-  const buyer=card.querySelector('.review');
-  const actions=card.querySelector('.review-actions');
-  const count=card.querySelector('[data-review-count]');
-  [head,price,offers,ratings,buyer,actions,count].forEach(node=>{
-    if(node){const clone=node.cloneNode(true);productDetailBody.appendChild(clone);}
-  });
-  const note=document.createElement('div');
-  note.className='detail-section';
-  note.innerHTML='<h3>Customer reviews and ratings</h3><div class="detail-review-note">Only original ratings and reviews published by each retailer should appear here. Live retailer data is not connected yet, so this page will show “Not connected” rather than inventing ratings or customer comments.</div>';
-  productDetailBody.appendChild(note);
-  productDetailModal.classList.add('open');
-}
-document.querySelectorAll('.card .producthead').forEach(head=>{
-  head.setAttribute('role','button');head.setAttribute('tabindex','0');
-  head.setAttribute('aria-label','Open product details for '+(head.querySelector('h3')?.textContent||'product'));
-  head.addEventListener('click',()=>openProductDetails(head.closest('.card')));
-  head.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openProductDetails(head.closest('.card'));}});
-});
-document.getElementById('closeProductDetail').addEventListener('click',()=>productDetailModal.classList.remove('open'));
-productDetailModal.addEventListener('click',e=>{if(e.target===productDetailModal)productDetailModal.classList.remove('open')});
-
-const reviewModal=document.getElementById('reviewModal');
-let activeReviewCard=null, chosenStars=0;
-function productReviews(card){
-  const key='bestdeal_reviews_v1_'+(card.dataset.name||'product').toLowerCase().replace(/[^a-z0-9]+/g,'-');
-  try{return JSON.parse(localStorage.getItem(key)||'[]')}catch(e){return []}
-}
-function saveProductReviews(card,list){
-  const key='bestdeal_reviews_v1_'+(card.dataset.name||'product').toLowerCase().replace(/[^a-z0-9]+/g,'-');
-  localStorage.setItem(key,JSON.stringify(list));
-}
-function refreshReviewCount(card){
-  const count=productReviews(card).length;
-  const el=card.querySelector('[data-review-count]');
-  if(el) el.textContent=count+' community review'+(count===1?'':'s')+' saved on this device';
-}
-function renderReviewList(card){
-  const list=productReviews(card), target=document.getElementById('reviewList');
-  target.replaceChildren();
-  if(!list.length){const p=document.createElement('p');p.textContent='No community reviews submitted on this device yet.';target.appendChild(p);return;}
-  list.slice().reverse().forEach(item=>{
-    const div=document.createElement('div');div.className='review-entry';
-    const name=document.createElement('strong');name.textContent=item.name+' · '+item.date;
-    const stars=document.createElement('div');stars.className='stars';stars.textContent='★'.repeat(item.rating)+'☆'.repeat(5-item.rating);
-    const body=document.createElement('div');body.textContent=item.text;
-    div.append(name,stars,body);target.appendChild(div);
-  });
-}
-function openReview(card,write){
-  activeReviewCard=card;chosenStars=0;
-  document.getElementById('reviewProductName').textContent=card.querySelector('h3')?.textContent||'Product';
-  document.getElementById('reviewModalTitle').textContent=write?'Write a review':'Customer reviews';
-  document.getElementById('reviewForm').style.display=write?'block':'none';
-  document.getElementById('reviewList').style.display='block';
-  document.querySelectorAll('[data-star]').forEach(b=>b.classList.remove('selected'));
-  renderReviewList(card);reviewModal.classList.add('open');
-}
-document.getElementById('results').addEventListener('click',e=>{
-  const btn=e.target.closest('[data-review-action]');if(!btn)return;
-  const card=btn.closest('.card');if(card)openReview(card,btn.dataset.reviewAction==='write');
-});
-document.querySelectorAll('.card[data-name]').forEach(refreshReviewCount);
-document.querySelectorAll('[data-star]').forEach(btn=>btn.addEventListener('click',()=>{
-  chosenStars=Number(btn.dataset.star);
-  document.querySelectorAll('[data-star]').forEach(b=>b.classList.toggle('selected',Number(b.dataset.star)<=chosenStars));
-}));
-document.getElementById('reviewForm').addEventListener('submit',e=>{
-  e.preventDefault();if(!activeReviewCard||chosenStars<1){alert('Please select a star rating.');return;}
-  const name=document.getElementById('reviewerName').value.trim(), textValue=document.getElementById('reviewText').value.trim();
-  if(!name||!textValue)return;
-  const list=productReviews(activeReviewCard);
-  list.push({name,rating:chosenStars,text:textValue,date:new Date().toLocaleDateString()});
-  saveProductReviews(activeReviewCard,list);refreshReviewCount(activeReviewCard);renderReviewList(activeReviewCard);
-  document.getElementById('reviewForm').reset();chosenStars=0;document.querySelectorAll('[data-star]').forEach(b=>b.classList.remove('selected'));
-  document.getElementById('reviewForm').style.display='none';
-  document.getElementById('reviewModalTitle').textContent='Thank you for your review';
-});
-document.getElementById('closeReview').addEventListener('click',()=>reviewModal.classList.remove('open'));
-reviewModal.addEventListener('click',e=>{if(e.target===reviewModal)reviewModal.classList.remove('open')});
-
-
-// Bank filter: keep retailer offer areas transparent until verified offers are supplied.
-document.querySelectorAll('[data-bank-filter]').forEach(select=>{
-  select.addEventListener('change',()=>{
-    const panel=select.closest('[data-offers]');
-    if(!panel)return;
-    const note=panel.querySelector('[data-filter-note]');
-    const bank=select.value;
-    panel.querySelectorAll('[data-offer-store]').forEach(store=>{
-      store.hidden=false;
-      const status=store.querySelector('.offer-status');
-      if(status)status.textContent='Offers not verified';
-      const message=store.querySelector('.offer-empty');
-      if(message)message.textContent=bank==='all'
-        ? 'No verified live bank offer is connected yet. Check the retailer checkout page for current eligible cards and terms.'
-        : 'No verified '+bank+' Bank offer is connected for this store yet. We will show it only after confirming the official offer terms.';
-    });
-    if(note)note.textContent=bank==='all'
-      ? 'Showing all retailer offer sections. Verified offers will include card type, discount, limits and expiry.'
-      : 'Filter selected: '+bank+'. No matching verified offer data is connected yet; no discount is being claimed.';
-  });
-});
-
 </script>
 </body></html>
