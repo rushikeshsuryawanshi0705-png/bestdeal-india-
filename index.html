@@ -67,6 +67,40 @@ footer{background:var(--navy);color:#cbd5e8;padding:27px max(5%,calc((100% - 116
 .card .producthead{cursor:pointer}
 .card .producthead:focus{outline:2px solid #365cf5;outline-offset:3px;border-radius:10px}
 
+
+/* Refined mobile-first comparison and bank-offer UI */
+:root{--bg:#f4f7fc;--blue:#3157e8;--navy:#111d38;--muted:#64718a;--line:#e4eaf3}
+.hero{padding-top:48px;padding-bottom:42px}
+.card{border-radius:19px;box-shadow:0 8px 26px #1c31500a;transition:transform .18s ease,box-shadow .18s ease}
+.card:active{transform:scale(.995)}
+.producthead{align-items:flex-start}
+.emoji{width:82px;height:82px}
+.rating-compare{background:linear-gradient(180deg,#fbfcff,#f7f9fd);border-radius:14px}
+.offer-panel{margin-top:14px;padding:13px;border:1px solid #e4eaf3;border-radius:14px;background:linear-gradient(180deg,#fff,#f9fbff)}
+.offer-heading{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px}
+.offer-heading h4{font-size:13px;margin:0}
+.offer-heading span{font-size:10px;color:#68758b}
+.offer-store{border:1px solid #edf0f5;background:white;border-radius:11px;padding:10px;margin-top:8px}
+.offer-store-head{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:12px;font-weight:800}
+.offer-status{font-size:10px;color:#9a6b12;background:#fff7e6;border-radius:20px;padding:4px 7px;font-weight:750}
+.offer-empty{font-size:11px;color:#68758b;line-height:1.45;margin-top:6px}
+.offer-rule{font-size:10px;color:#7a879b;margin-top:9px;line-height:1.45}
+.offer-chip{display:inline-block;margin:6px 5px 0 0;padding:5px 8px;background:#eef5ff;color:#2e55c9;border-radius:7px;font-size:10px;font-weight:750}
+.detail-section{margin-top:18px}
+@media(max-width:580px){.container{padding-left:14px;padding-right:14px}.grid{grid-template-columns:1fr}.card{padding:15px}.hero h1{font-size:34px}.search{border-radius:13px}.sectionhead h2{font-size:20px}}
+
+
+.offer-tools{display:grid;grid-template-columns:1fr;gap:9px;margin:10px 0}
+.offer-tools label{font-size:11px;font-weight:800;color:#526079}
+.offer-tools select{width:100%;border:1px solid #dce4f0;border-radius:10px;padding:10px;background:#fff;color:#25324a;font:inherit;font-size:12px}
+.offer-store[hidden]{display:none!important}
+.effective-price{margin-top:10px;border:1px solid #dce9df;background:#f4fbf6;border-radius:12px;padding:11px}
+.effective-price h5{margin:0 0 7px;font-size:12px;color:#176a46}
+.effective-price .price-line{display:flex;justify-content:space-between;gap:8px;font-size:11px;padding:4px 0;color:#526079}
+.effective-price .price-final{border-top:1px solid #dce9df;margin-top:5px;padding-top:8px;font-size:13px;font-weight:850;color:#176a46}
+.offer-expiry{font-size:10px;color:#7a879b;margin-top:5px}
+.offer-filter-note{font-size:10px;color:#69768b;line-height:1.4;margin-top:5px}
+
 </style>
 </head>
 <body>
@@ -80,7 +114,47 @@ footer{background:var(--navy);color:#cbd5e8;padding:27px max(5%,calc((100% - 116
 <button class="chip active" data-cat="all" data-en="All products" data-mr="सर्व प्रॉडक्ट्स" data-hi="सभी प्रोडक्ट">All products</button><button class="chip" data-cat="mobiles" data-en="Mobiles" data-mr="मोबाईल" data-hi="मोबाइल">Mobiles</button><button class="chip" data-cat="computers" data-en="Laptops & tablets" data-mr="लॅपटॉप आणि टॅब्लेट" data-hi="लैपटॉप और टैबलेट">Laptops & tablets</button><button class="chip" data-cat="audio" data-en="Audio" data-mr="ऑडिओ" data-hi="ऑडियो">Audio</button><button class="chip" data-cat="fashion" data-en="Fashion" data-mr="फॅशन" data-hi="फैशन">Fashion</button><button class="chip" data-cat="home" data-en="Home & kitchen" data-mr="घर आणि किचन" data-hi="घर और किचन">Home & kitchen</button><button class="chip" data-cat="beauty" data-en="Beauty" data-mr="ब्युटी" data-hi="ब्यूटी">Beauty</button><button class="chip" data-cat="appliances" data-en="Appliances" data-mr="घरगुती उपकरणे" data-hi="उपकरण">Appliances</button>
 </div>
 <div class="grid" id="results">
-<article class="card" data-name="iphone apple 17 pro mobile smartphone" data-cat="mobiles" data-search="Apple iPhone 17 Pro"><div class="producthead"><div class="emoji">📱</div><div><h3>Apple iPhone 17 Pro</h3><div class="meta">Mobile · Smartphone</div><div class="rating">★ Buyer reviews: not connected</div><span class="tag">Compare retailer offers</span></div></div><div class="pricebox" data-en="Retailer search" data-hi="स्टोर पर खोजें"><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Apple+iPhone+17+Pro" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Apple%20iPhone%2017%20Pro" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="rating-compare">
+<article class="card" data-name="iphone apple 17 pro mobile smartphone" data-cat="mobiles" data-search="Apple iPhone 17 Pro"><div class="producthead"><div class="emoji">📱</div><div><h3>Apple iPhone 17 Pro</h3><div class="meta">Mobile · Smartphone</div><div class="rating">★ Buyer reviews: not connected</div><span class="tag">Compare retailer offers</span></div></div><div class="pricebox" data-en="Retailer search" data-hi="स्टोर पर खोजें"><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Apple+iPhone+17+Pro" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Apple%20iPhone%2017%20Pro" target="_blank" rel="noopener">Find price ↗</a></div></div>
+<div class="offer-panel" data-offers>
+  <div class="offer-heading"><h4>🏦 Bank & card offers</h4><span>Store-wise</span></div>
+  <div class="offer-tools">
+    <label>Filter offers by bank / card
+      <select data-bank-filter aria-label="Filter bank offers">
+        <option value="all">All banks and cards</option>
+        <option value="HDFC">HDFC Bank</option>
+        <option value="ICICI">ICICI Bank</option>
+        <option value="SBI">SBI Card</option>
+        <option value="Axis">Axis Bank</option>
+        <option value="Kotak">Kotak Mahindra Bank</option>
+        <option value="其他">Other banks</option>
+      </select>
+    </label>
+  </div>
+  <div class="offer-store" data-offer-store="Amazon">
+    <div class="offer-store-head"><span>Amazon</span><span class="offer-status">Offers not verified</span></div>
+    <div class="offer-empty">No verified live bank offer is connected yet. Check the retailer checkout page for current eligible cards and terms.</div>
+  </div>
+  <div class="offer-store" data-offer-store="Flipkart">
+    <div class="offer-store-head"><span>Flipkart</span><span class="offer-status">Offers not verified</span></div>
+    <div class="offer-empty">No verified live bank offer is connected yet. HDFC or other card discounts will appear here only after their current offer is confirmed.</div>
+  </div>
+  <div class="offer-store" data-offer-store="Other">
+    <div class="offer-store-head"><span>Croma / Reliance Digital</span><span class="offer-status">Offers not verified</span></div>
+    <div class="offer-empty">Current bank and card offers are not connected yet.</div>
+  </div>
+  
+  <div class="effective-price">
+    <h5>Final effective price</h5>
+    <div class="price-line"><span>Product price</span><strong>Not connected</strong></div>
+    <div class="price-line"><span>Verified bank discount</span><strong>Not connected</strong></div>
+    <div class="price-line"><span>Verified coupon discount</span><strong>Not connected</strong></div>
+    <div class="price-line price-final"><span>Payable price</span><strong>Cannot calculate yet</strong></div>
+    <div class="offer-expiry">Offer validity / expiry: Not available until a current offer is verified.</div>
+  </div>
+  <div class="offer-filter-note" data-filter-note>Bank filters will show matching verified offers when official offer data is connected. No discount is assumed or estimated.</div>
+<div class="offer-rule">Always check eligible card type, minimum transaction value, maximum discount, EMI conditions and offer expiry at checkout.</div>
+</div>
+<div class="rating-compare">
 <h4>Customer ratings by store</h4>
 <div class="rating-lines">
 <div class="rating-source"><span>Amazon customer rating</span><strong>Not connected</strong><small style="display:block;color:#7b879a;margin-top:4px">Review count: —</small></div>
@@ -90,7 +164,47 @@ footer{background:var(--navy);color:#cbd5e8;padding:27px max(5%,calc((100% - 116
 </div>
 <div class="rating-footnote">BestDeal India shows each retailer's own customer rating separately. No combined or calculated BestDeal rating is used. Live ratings, review counts and source links will appear after authorised data integration.</div>
 </div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div><div class="review-actions"><button class="review-btn" type="button" data-review-action="read">Read reviews</button><button class="review-btn" type="button" data-review-action="write">Write a review</button></div><div class="review-count" data-review-count>0 community reviews submitted on this device</div></article>
-<article class="card" data-name="samsung galaxy s25 ultra mobile phone" data-cat="mobiles" data-search="Samsung Galaxy S25 Ultra"><div class="producthead"><div class="emoji">📲</div><div><h3>Samsung Galaxy S25 Ultra</h3><div class="meta">Mobile · Smartphone</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Samsung+Galaxy+S25+Ultra" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Samsung%20Galaxy%20S25%20Ultra" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="rating-compare">
+<article class="card" data-name="samsung galaxy s25 ultra mobile phone" data-cat="mobiles" data-search="Samsung Galaxy S25 Ultra"><div class="producthead"><div class="emoji">📲</div><div><h3>Samsung Galaxy S25 Ultra</h3><div class="meta">Mobile · Smartphone</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Samsung+Galaxy+S25+Ultra" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Samsung%20Galaxy%20S25%20Ultra" target="_blank" rel="noopener">Find price ↗</a></div></div>
+<div class="offer-panel" data-offers>
+  <div class="offer-heading"><h4>🏦 Bank & card offers</h4><span>Store-wise</span></div>
+  <div class="offer-tools">
+    <label>Filter offers by bank / card
+      <select data-bank-filter aria-label="Filter bank offers">
+        <option value="all">All banks and cards</option>
+        <option value="HDFC">HDFC Bank</option>
+        <option value="ICICI">ICICI Bank</option>
+        <option value="SBI">SBI Card</option>
+        <option value="Axis">Axis Bank</option>
+        <option value="Kotak">Kotak Mahindra Bank</option>
+        <option value="其他">Other banks</option>
+      </select>
+    </label>
+  </div>
+  <div class="offer-store">
+    <div class="offer-store-head"><span>Amazon</span><span class="offer-status">Offers not verified</span></div>
+    <div class="offer-empty">No verified live bank offer is connected yet. Check the retailer checkout page for current eligible cards and terms.</div>
+  </div>
+  <div class="offer-store">
+    <div class="offer-store-head"><span>Flipkart</span><span class="offer-status">Offers not verified</span></div>
+    <div class="offer-empty">No verified live bank offer is connected yet. HDFC or other card discounts will appear here only after their current offer is confirmed.</div>
+  </div>
+  <div class="offer-store">
+    <div class="offer-store-head"><span>Croma / Reliance Digital</span><span class="offer-status">Offers not verified</span></div>
+    <div class="offer-empty">Current bank and card offers are not connected yet.</div>
+  </div>
+  
+  <div class="effective-price">
+    <h5>Final effective price</h5>
+    <div class="price-line"><span>Product price</span><strong>Not connected</strong></div>
+    <div class="price-line"><span>Verified bank discount</span><strong>Not connected</strong></div>
+    <div class="price-line"><span>Verified coupon discount</span><strong>Not connected</strong></div>
+    <div class="price-line price-final"><span>Payable price</span><strong>Cannot calculate yet</strong></div>
+    <div class="offer-expiry">Offer validity / expiry: Not available until a current offer is verified.</div>
+  </div>
+  <div class="offer-filter-note" data-filter-note>Bank filters will show matching verified offers when official offer data is connected. No discount is assumed or estimated.</div>
+<div class="offer-rule">Always check eligible card type, minimum transaction value, maximum discount, EMI conditions and offer expiry at checkout.</div>
+</div>
+<div class="rating-compare">
 <h4>Customer ratings by store</h4>
 <div class="rating-lines">
 <div class="rating-source"><span>Amazon customer rating</span><strong>Not connected</strong><small style="display:block;color:#7b879a;margin-top:4px">Review count: —</small></div>
@@ -100,7 +214,47 @@ footer{background:var(--navy);color:#cbd5e8;padding:27px max(5%,calc((100% - 116
 </div>
 <div class="rating-footnote">BestDeal India shows each retailer's own customer rating separately. No combined or calculated BestDeal rating is used. Live ratings, review counts and source links will appear after authorised data integration.</div>
 </div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div><div class="review-actions"><button class="review-btn" type="button" data-review-action="read">Read reviews</button><button class="review-btn" type="button" data-review-action="write">Write a review</button></div><div class="review-count" data-review-count>0 community reviews submitted on this device</div></article>
-<article class="card" data-name="macbook air apple laptop computer" data-cat="computers" data-search="Apple MacBook Air"><div class="producthead"><div class="emoji">💻</div><div><h3>Apple MacBook Air</h3><div class="meta">Laptop · Computer</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Apple+MacBook+Air" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Apple%20MacBook%20Air" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="rating-compare">
+<article class="card" data-name="macbook air apple laptop computer" data-cat="computers" data-search="Apple MacBook Air"><div class="producthead"><div class="emoji">💻</div><div><h3>Apple MacBook Air</h3><div class="meta">Laptop · Computer</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Apple+MacBook+Air" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Apple%20MacBook%20Air" target="_blank" rel="noopener">Find price ↗</a></div></div>
+<div class="offer-panel" data-offers>
+  <div class="offer-heading"><h4>🏦 Bank & card offers</h4><span>Store-wise</span></div>
+  <div class="offer-tools">
+    <label>Filter offers by bank / card
+      <select data-bank-filter aria-label="Filter bank offers">
+        <option value="all">All banks and cards</option>
+        <option value="HDFC">HDFC Bank</option>
+        <option value="ICICI">ICICI Bank</option>
+        <option value="SBI">SBI Card</option>
+        <option value="Axis">Axis Bank</option>
+        <option value="Kotak">Kotak Mahindra Bank</option>
+        <option value="其他">Other banks</option>
+      </select>
+    </label>
+  </div>
+  <div class="offer-store">
+    <div class="offer-store-head"><span>Amazon</span><span class="offer-status">Offers not verified</span></div>
+    <div class="offer-empty">No verified live bank offer is connected yet. Check the retailer checkout page for current eligible cards and terms.</div>
+  </div>
+  <div class="offer-store">
+    <div class="offer-store-head"><span>Flipkart</span><span class="offer-status">Offers not verified</span></div>
+    <div class="offer-empty">No verified live bank offer is connected yet. HDFC or other card discounts will appear here only after their current offer is confirmed.</div>
+  </div>
+  <div class="offer-store">
+    <div class="offer-store-head"><span>Croma / Reliance Digital</span><span class="offer-status">Offers not verified</span></div>
+    <div class="offer-empty">Current bank and card offers are not connected yet.</div>
+  </div>
+  
+  <div class="effective-price">
+    <h5>Final effective price</h5>
+    <div class="price-line"><span>Product price</span><strong>Not connected</strong></div>
+    <div class="price-line"><span>Verified bank discount</span><strong>Not connected</strong></div>
+    <div class="price-line"><span>Verified coupon discount</span><strong>Not connected</strong></div>
+    <div class="price-line price-final"><span>Payable price</span><strong>Cannot calculate yet</strong></div>
+    <div class="offer-expiry">Offer validity / expiry: Not available until a current offer is verified.</div>
+  </div>
+  <div class="offer-filter-note" data-filter-note>Bank filters will show matching verified offers when official offer data is connected. No discount is assumed or estimated.</div>
+<div class="offer-rule">Always check eligible card type, minimum transaction value, maximum discount, EMI conditions and offer expiry at checkout.</div>
+</div>
+<div class="rating-compare">
 <h4>Customer ratings by store</h4>
 <div class="rating-lines">
 <div class="rating-source"><span>Amazon customer rating</span><strong>Not connected</strong><small style="display:block;color:#7b879a;margin-top:4px">Review count: —</small></div>
@@ -110,7 +264,47 @@ footer{background:var(--navy);color:#cbd5e8;padding:27px max(5%,calc((100% - 116
 </div>
 <div class="rating-footnote">BestDeal India shows each retailer's own customer rating separately. No combined or calculated BestDeal rating is used. Live ratings, review counts and source links will appear after authorised data integration.</div>
 </div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div><div class="review-actions"><button class="review-btn" type="button" data-review-action="read">Read reviews</button><button class="review-btn" type="button" data-review-action="write">Write a review</button></div><div class="review-count" data-review-count>0 community reviews submitted on this device</div></article>
-<article class="card" data-name="sony wireless headphones earbuds audio" data-cat="audio" data-search="Sony wireless headphones"><div class="producthead"><div class="emoji">🎧</div><div><h3>Sony Wireless Headphones</h3><div class="meta">Audio · Headphones</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Sony+wireless+headphones" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Sony%20wireless%20headphones" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="rating-compare">
+<article class="card" data-name="sony wireless headphones earbuds audio" data-cat="audio" data-search="Sony wireless headphones"><div class="producthead"><div class="emoji">🎧</div><div><h3>Sony Wireless Headphones</h3><div class="meta">Audio · Headphones</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Sony+wireless+headphones" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Sony%20wireless%20headphones" target="_blank" rel="noopener">Find price ↗</a></div></div>
+<div class="offer-panel" data-offers>
+  <div class="offer-heading"><h4>🏦 Bank & card offers</h4><span>Store-wise</span></div>
+  <div class="offer-tools">
+    <label>Filter offers by bank / card
+      <select data-bank-filter aria-label="Filter bank offers">
+        <option value="all">All banks and cards</option>
+        <option value="HDFC">HDFC Bank</option>
+        <option value="ICICI">ICICI Bank</option>
+        <option value="SBI">SBI Card</option>
+        <option value="Axis">Axis Bank</option>
+        <option value="Kotak">Kotak Mahindra Bank</option>
+        <option value="其他">Other banks</option>
+      </select>
+    </label>
+  </div>
+  <div class="offer-store">
+    <div class="offer-store-head"><span>Amazon</span><span class="offer-status">Offers not verified</span></div>
+    <div class="offer-empty">No verified live bank offer is connected yet. Check the retailer checkout page for current eligible cards and terms.</div>
+  </div>
+  <div class="offer-store">
+    <div class="offer-store-head"><span>Flipkart</span><span class="offer-status">Offers not verified</span></div>
+    <div class="offer-empty">No verified live bank offer is connected yet. HDFC or other card discounts will appear here only after their current offer is confirmed.</div>
+  </div>
+  <div class="offer-store">
+    <div class="offer-store-head"><span>Croma / Reliance Digital</span><span class="offer-status">Offers not verified</span></div>
+    <div class="offer-empty">Current bank and card offers are not connected yet.</div>
+  </div>
+  
+  <div class="effective-price">
+    <h5>Final effective price</h5>
+    <div class="price-line"><span>Product price</span><strong>Not connected</strong></div>
+    <div class="price-line"><span>Verified bank discount</span><strong>Not connected</strong></div>
+    <div class="price-line"><span>Verified coupon discount</span><strong>Not connected</strong></div>
+    <div class="price-line price-final"><span>Payable price</span><strong>Cannot calculate yet</strong></div>
+    <div class="offer-expiry">Offer validity / expiry: Not available until a current offer is verified.</div>
+  </div>
+  <div class="offer-filter-note" data-filter-note>Bank filters will show matching verified offers when official offer data is connected. No discount is assumed or estimated.</div>
+<div class="offer-rule">Always check eligible card type, minimum transaction value, maximum discount, EMI conditions and offer expiry at checkout.</div>
+</div>
+<div class="rating-compare">
 <h4>Customer ratings by store</h4>
 <div class="rating-lines">
 <div class="rating-source"><span>Amazon customer rating</span><strong>Not connected</strong><small style="display:block;color:#7b879a;margin-top:4px">Review count: —</small></div>
@@ -120,7 +314,47 @@ footer{background:var(--navy);color:#cbd5e8;padding:27px max(5%,calc((100% - 116
 </div>
 <div class="rating-footnote">BestDeal India shows each retailer's own customer rating separately. No combined or calculated BestDeal rating is used. Live ratings, review counts and source links will appear after authorised data integration.</div>
 </div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div><div class="review-actions"><button class="review-btn" type="button" data-review-action="read">Read reviews</button><button class="review-btn" type="button" data-review-action="write">Write a review</button></div><div class="review-count" data-review-count>0 community reviews submitted on this device</div></article>
-<article class="card" data-name="nike running shoes sneakers fashion" data-cat="fashion" data-search="Nike running shoes"><div class="producthead"><div class="emoji">👟</div><div><h3>Nike Running Shoes</h3><div class="meta">Fashion · Footwear</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Nike+running+shoes" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Nike%20running%20shoes" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="rating-compare">
+<article class="card" data-name="nike running shoes sneakers fashion" data-cat="fashion" data-search="Nike running shoes"><div class="producthead"><div class="emoji">👟</div><div><h3>Nike Running Shoes</h3><div class="meta">Fashion · Footwear</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=Nike+running+shoes" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=Nike%20running%20shoes" target="_blank" rel="noopener">Find price ↗</a></div></div>
+<div class="offer-panel" data-offers>
+  <div class="offer-heading"><h4>🏦 Bank & card offers</h4><span>Store-wise</span></div>
+  <div class="offer-tools">
+    <label>Filter offers by bank / card
+      <select data-bank-filter aria-label="Filter bank offers">
+        <option value="all">All banks and cards</option>
+        <option value="HDFC">HDFC Bank</option>
+        <option value="ICICI">ICICI Bank</option>
+        <option value="SBI">SBI Card</option>
+        <option value="Axis">Axis Bank</option>
+        <option value="Kotak">Kotak Mahindra Bank</option>
+        <option value="其他">Other banks</option>
+      </select>
+    </label>
+  </div>
+  <div class="offer-store">
+    <div class="offer-store-head"><span>Amazon</span><span class="offer-status">Offers not verified</span></div>
+    <div class="offer-empty">No verified live bank offer is connected yet. Check the retailer checkout page for current eligible cards and terms.</div>
+  </div>
+  <div class="offer-store">
+    <div class="offer-store-head"><span>Flipkart</span><span class="offer-status">Offers not verified</span></div>
+    <div class="offer-empty">No verified live bank offer is connected yet. HDFC or other card discounts will appear here only after their current offer is confirmed.</div>
+  </div>
+  <div class="offer-store">
+    <div class="offer-store-head"><span>Croma / Reliance Digital</span><span class="offer-status">Offers not verified</span></div>
+    <div class="offer-empty">Current bank and card offers are not connected yet.</div>
+  </div>
+  
+  <div class="effective-price">
+    <h5>Final effective price</h5>
+    <div class="price-line"><span>Product price</span><strong>Not connected</strong></div>
+    <div class="price-line"><span>Verified bank discount</span><strong>Not connected</strong></div>
+    <div class="price-line"><span>Verified coupon discount</span><strong>Not connected</strong></div>
+    <div class="price-line price-final"><span>Payable price</span><strong>Cannot calculate yet</strong></div>
+    <div class="offer-expiry">Offer validity / expiry: Not available until a current offer is verified.</div>
+  </div>
+  <div class="offer-filter-note" data-filter-note>Bank filters will show matching verified offers when official offer data is connected. No discount is assumed or estimated.</div>
+<div class="offer-rule">Always check eligible card type, minimum transaction value, maximum discount, EMI conditions and offer expiry at checkout.</div>
+</div>
+<div class="rating-compare">
 <h4>Customer ratings by store</h4>
 <div class="rating-lines">
 <div class="rating-source"><span>Amazon customer rating</span><strong>Not connected</strong><small style="display:block;color:#7b879a;margin-top:4px">Review count: —</small></div>
@@ -130,7 +364,47 @@ footer{background:var(--navy);color:#cbd5e8;padding:27px max(5%,calc((100% - 116
 </div>
 <div class="rating-footnote">BestDeal India shows each retailer's own customer rating separately. No combined or calculated BestDeal rating is used. Live ratings, review counts and source links will appear after authorised data integration.</div>
 </div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div><div class="review-actions"><button class="review-btn" type="button" data-review-action="read">Read reviews</button><button class="review-btn" type="button" data-review-action="write">Write a review</button></div><div class="review-count" data-review-count>0 community reviews submitted on this device</div></article>
-<article class="card" data-name="mixer grinder kitchen appliance home" data-cat="home" data-search="mixer grinder"><div class="producthead"><div class="emoji">🥣</div><div><h3>Mixer Grinder</h3><div class="meta">Home & kitchen · Appliance</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=mixer+grinder" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=mixer%20grinder" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="rating-compare">
+<article class="card" data-name="mixer grinder kitchen appliance home" data-cat="home" data-search="mixer grinder"><div class="producthead"><div class="emoji">🥣</div><div><h3>Mixer Grinder</h3><div class="meta">Home & kitchen · Appliance</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=mixer+grinder" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=mixer%20grinder" target="_blank" rel="noopener">Find price ↗</a></div></div>
+<div class="offer-panel" data-offers>
+  <div class="offer-heading"><h4>🏦 Bank & card offers</h4><span>Store-wise</span></div>
+  <div class="offer-tools">
+    <label>Filter offers by bank / card
+      <select data-bank-filter aria-label="Filter bank offers">
+        <option value="all">All banks and cards</option>
+        <option value="HDFC">HDFC Bank</option>
+        <option value="ICICI">ICICI Bank</option>
+        <option value="SBI">SBI Card</option>
+        <option value="Axis">Axis Bank</option>
+        <option value="Kotak">Kotak Mahindra Bank</option>
+        <option value="其他">Other banks</option>
+      </select>
+    </label>
+  </div>
+  <div class="offer-store">
+    <div class="offer-store-head"><span>Amazon</span><span class="offer-status">Offers not verified</span></div>
+    <div class="offer-empty">No verified live bank offer is connected yet. Check the retailer checkout page for current eligible cards and terms.</div>
+  </div>
+  <div class="offer-store">
+    <div class="offer-store-head"><span>Flipkart</span><span class="offer-status">Offers not verified</span></div>
+    <div class="offer-empty">No verified live bank offer is connected yet. HDFC or other card discounts will appear here only after their current offer is confirmed.</div>
+  </div>
+  <div class="offer-store">
+    <div class="offer-store-head"><span>Croma / Reliance Digital</span><span class="offer-status">Offers not verified</span></div>
+    <div class="offer-empty">Current bank and card offers are not connected yet.</div>
+  </div>
+  
+  <div class="effective-price">
+    <h5>Final effective price</h5>
+    <div class="price-line"><span>Product price</span><strong>Not connected</strong></div>
+    <div class="price-line"><span>Verified bank discount</span><strong>Not connected</strong></div>
+    <div class="price-line"><span>Verified coupon discount</span><strong>Not connected</strong></div>
+    <div class="price-line price-final"><span>Payable price</span><strong>Cannot calculate yet</strong></div>
+    <div class="offer-expiry">Offer validity / expiry: Not available until a current offer is verified.</div>
+  </div>
+  <div class="offer-filter-note" data-filter-note>Bank filters will show matching verified offers when official offer data is connected. No discount is assumed or estimated.</div>
+<div class="offer-rule">Always check eligible card type, minimum transaction value, maximum discount, EMI conditions and offer expiry at checkout.</div>
+</div>
+<div class="rating-compare">
 <h4>Customer ratings by store</h4>
 <div class="rating-lines">
 <div class="rating-source"><span>Amazon customer rating</span><strong>Not connected</strong><small style="display:block;color:#7b879a;margin-top:4px">Review count: —</small></div>
@@ -140,7 +414,47 @@ footer{background:var(--navy);color:#cbd5e8;padding:27px max(5%,calc((100% - 116
 </div>
 <div class="rating-footnote">BestDeal India shows each retailer's own customer rating separately. No combined or calculated BestDeal rating is used. Live ratings, review counts and source links will appear after authorised data integration.</div>
 </div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div><div class="review-actions"><button class="review-btn" type="button" data-review-action="read">Read reviews</button><button class="review-btn" type="button" data-review-action="write">Write a review</button></div><div class="review-count" data-review-count>0 community reviews submitted on this device</div></article>
-<article class="card" data-name="smart tv television electronics home" data-cat="appliances" data-search="smart TV"><div class="producthead"><div class="emoji">📺</div><div><h3>4K Smart TV</h3><div class="meta">Electronics · Television</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=4K+smart+TV" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=4K%20smart%20TV" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="rating-compare">
+<article class="card" data-name="smart tv television electronics home" data-cat="appliances" data-search="smart TV"><div class="producthead"><div class="emoji">📺</div><div><h3>4K Smart TV</h3><div class="meta">Electronics · Television</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=4K+smart+TV" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=4K%20smart%20TV" target="_blank" rel="noopener">Find price ↗</a></div></div>
+<div class="offer-panel" data-offers>
+  <div class="offer-heading"><h4>🏦 Bank & card offers</h4><span>Store-wise</span></div>
+  <div class="offer-tools">
+    <label>Filter offers by bank / card
+      <select data-bank-filter aria-label="Filter bank offers">
+        <option value="all">All banks and cards</option>
+        <option value="HDFC">HDFC Bank</option>
+        <option value="ICICI">ICICI Bank</option>
+        <option value="SBI">SBI Card</option>
+        <option value="Axis">Axis Bank</option>
+        <option value="Kotak">Kotak Mahindra Bank</option>
+        <option value="其他">Other banks</option>
+      </select>
+    </label>
+  </div>
+  <div class="offer-store">
+    <div class="offer-store-head"><span>Amazon</span><span class="offer-status">Offers not verified</span></div>
+    <div class="offer-empty">No verified live bank offer is connected yet. Check the retailer checkout page for current eligible cards and terms.</div>
+  </div>
+  <div class="offer-store">
+    <div class="offer-store-head"><span>Flipkart</span><span class="offer-status">Offers not verified</span></div>
+    <div class="offer-empty">No verified live bank offer is connected yet. HDFC or other card discounts will appear here only after their current offer is confirmed.</div>
+  </div>
+  <div class="offer-store">
+    <div class="offer-store-head"><span>Croma / Reliance Digital</span><span class="offer-status">Offers not verified</span></div>
+    <div class="offer-empty">Current bank and card offers are not connected yet.</div>
+  </div>
+  
+  <div class="effective-price">
+    <h5>Final effective price</h5>
+    <div class="price-line"><span>Product price</span><strong>Not connected</strong></div>
+    <div class="price-line"><span>Verified bank discount</span><strong>Not connected</strong></div>
+    <div class="price-line"><span>Verified coupon discount</span><strong>Not connected</strong></div>
+    <div class="price-line price-final"><span>Payable price</span><strong>Cannot calculate yet</strong></div>
+    <div class="offer-expiry">Offer validity / expiry: Not available until a current offer is verified.</div>
+  </div>
+  <div class="offer-filter-note" data-filter-note>Bank filters will show matching verified offers when official offer data is connected. No discount is assumed or estimated.</div>
+<div class="offer-rule">Always check eligible card type, minimum transaction value, maximum discount, EMI conditions and offer expiry at checkout.</div>
+</div>
+<div class="rating-compare">
 <h4>Customer ratings by store</h4>
 <div class="rating-lines">
 <div class="rating-source"><span>Amazon customer rating</span><strong>Not connected</strong><small style="display:block;color:#7b879a;margin-top:4px">Review count: —</small></div>
@@ -150,7 +464,47 @@ footer{background:var(--navy);color:#cbd5e8;padding:27px max(5%,calc((100% - 116
 </div>
 <div class="rating-footnote">BestDeal India shows each retailer's own customer rating separately. No combined or calculated BestDeal rating is used. Live ratings, review counts and source links will appear after authorised data integration.</div>
 </div><div class="review"><b>Buyer feedback:</b> No verified buyer rating available in this demo.</div><div class="review-actions"><button class="review-btn" type="button" data-review-action="read">Read reviews</button><button class="review-btn" type="button" data-review-action="write">Write a review</button></div><div class="review-count" data-review-count>0 community reviews submitted on this device</div></article>
-<article class="card" data-name="face wash sunscreen skincare beauty" data-cat="beauty" data-search="face wash sunscreen"><div class="producthead"><div class="emoji">🧴</div><div><h3>Face Wash & Sunscreen</h3><div class="meta">Beauty · Personal care</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=face+wash+sunscreen" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=face%20wash%20sunscreen" target="_blank" rel="noopener">Find price ↗</a></div></div><div class="rating-compare">
+<article class="card" data-name="face wash sunscreen skincare beauty" data-cat="beauty" data-search="face wash sunscreen"><div class="producthead"><div class="emoji">🧴</div><div><h3>Face Wash & Sunscreen</h3><div class="meta">Beauty · Personal care</div><div class="rating">★ Buyer reviews: not connected</div></div></div><div class="pricebox"><div class="store"><span>Amazon</span><a href="https://www.amazon.in/s?k=face+wash+sunscreen" target="_blank" rel="noopener">Find price ↗</a></div><div class="store"><span>Flipkart</span><a href="https://www.flipkart.com/search?q=face%20wash%20sunscreen" target="_blank" rel="noopener">Find price ↗</a></div></div>
+<div class="offer-panel" data-offers>
+  <div class="offer-heading"><h4>🏦 Bank & card offers</h4><span>Store-wise</span></div>
+  <div class="offer-tools">
+    <label>Filter offers by bank / card
+      <select data-bank-filter aria-label="Filter bank offers">
+        <option value="all">All banks and cards</option>
+        <option value="HDFC">HDFC Bank</option>
+        <option value="ICICI">ICICI Bank</option>
+        <option value="SBI">SBI Card</option>
+        <option value="Axis">Axis Bank</option>
+        <option value="Kotak">Kotak Mahindra Bank</option>
+        <option value="其他">Other banks</option>
+      </select>
+    </label>
+  </div>
+  <div class="offer-store">
+    <div class="offer-store-head"><span>Amazon</span><span class="offer-status">Offers not verified</span></div>
+    <div class="offer-empty">No verified live bank offer is connected yet. Check the retailer checkout page for current eligible cards and terms.</div>
+  </div>
+  <div class="offer-store">
+    <div class="offer-store-head"><span>Flipkart</span><span class="offer-status">Offers not verified</span></div>
+    <div class="offer-empty">No verified live bank offer is connected yet. HDFC or other card discounts will appear here only after their current offer is confirmed.</div>
+  </div>
+  <div class="offer-store">
+    <div class="offer-store-head"><span>Croma / Reliance Digital</span><span class="offer-status">Offers not verified</span></div>
+    <div class="offer-empty">Current bank and card offers are not connected yet.</div>
+  </div>
+  
+  <div class="effective-price">
+    <h5>Final effective price</h5>
+    <div class="price-line"><span>Product price</span><strong>Not connected</strong></div>
+    <div class="price-line"><span>Verified bank discount</span><strong>Not connected</strong></div>
+    <div class="price-line"><span>Verified coupon discount</span><strong>Not connected</strong></div>
+    <div class="price-line price-final"><span>Payable price</span><strong>Cannot calculate yet</strong></div>
+    <div class="offer-expiry">Offer validity / expiry: Not available until a current offer is verified.</div>
+  </div>
+  <div class="offer-filter-note" data-filter-note>Bank filters will show matching verified offers when official offer data is connected. No discount is assumed or estimated.</div>
+<div class="offer-rule">Always check eligible card type, minimum transaction value, maximum discount, EMI conditions and offer expiry at checkout.</div>
+</div>
+<div class="rating-compare">
 <h4>Customer ratings by store</h4>
 <div class="rating-lines">
 <div class="rating-source"><span>Amazon customer rating</span><strong>Not connected</strong><small style="display:block;color:#7b879a;margin-top:4px">Review count: —</small></div>
@@ -244,10 +598,11 @@ function openProductDetails(card){
   const head=card.querySelector('.producthead');
   const price=card.querySelector('.pricebox');
   const ratings=card.querySelector('.rating-compare');
+  const offers=card.querySelector('[data-offers]');
   const buyer=card.querySelector('.review');
   const actions=card.querySelector('.review-actions');
   const count=card.querySelector('[data-review-count]');
-  [head,price,ratings,buyer,actions,count].forEach(node=>{
+  [head,price,offers,ratings,buyer,actions,count].forEach(node=>{
     if(node){const clone=node.cloneNode(true);productDetailBody.appendChild(clone);}
   });
   const note=document.createElement('div');
@@ -323,6 +678,29 @@ document.getElementById('reviewForm').addEventListener('submit',e=>{
 });
 document.getElementById('closeReview').addEventListener('click',()=>reviewModal.classList.remove('open'));
 reviewModal.addEventListener('click',e=>{if(e.target===reviewModal)reviewModal.classList.remove('open')});
+
+
+// Bank filter: keep retailer offer areas transparent until verified offers are supplied.
+document.querySelectorAll('[data-bank-filter]').forEach(select=>{
+  select.addEventListener('change',()=>{
+    const panel=select.closest('[data-offers]');
+    if(!panel)return;
+    const note=panel.querySelector('[data-filter-note]');
+    const bank=select.value;
+    panel.querySelectorAll('[data-offer-store]').forEach(store=>{
+      store.hidden=false;
+      const status=store.querySelector('.offer-status');
+      if(status)status.textContent='Offers not verified';
+      const message=store.querySelector('.offer-empty');
+      if(message)message.textContent=bank==='all'
+        ? 'No verified live bank offer is connected yet. Check the retailer checkout page for current eligible cards and terms.'
+        : 'No verified '+bank+' Bank offer is connected for this store yet. We will show it only after confirming the official offer terms.';
+    });
+    if(note)note.textContent=bank==='all'
+      ? 'Showing all retailer offer sections. Verified offers will include card type, discount, limits and expiry.'
+      : 'Filter selected: '+bank+'. No matching verified offer data is connected yet; no discount is being claimed.';
+  });
+});
 
 </script>
 </body></html>
