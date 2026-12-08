@@ -52,6 +52,21 @@ footer{background:var(--navy);color:#cbd5e8;padding:27px max(5%,calc((100% - 116
 .bestdeal-score strong{font-size:17px;color:#128455}
 .rating-footnote{font-size:10px;color:#758197;line-height:1.45;margin-top:7px}
 
+
+.product-detail-modal{display:none;position:fixed;inset:0;background:#101b3588;z-index:950;align-items:flex-end;justify-content:center;padding:0}
+.product-detail-modal.open{display:flex}
+.product-detail-panel{background:#fff;border-radius:20px 20px 0 0;width:min(100%,760px);max-height:92vh;overflow:auto;padding:18px 18px 28px;box-shadow:0 -10px 40px #0002}
+.product-detail-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}
+.product-detail-title{font-size:19px;font-weight:850;margin:0}
+.product-detail-close{border:0;background:#f0f2f6;border-radius:50%;width:34px;height:34px;font-size:20px;cursor:pointer}
+.detail-section{margin-top:16px;border-top:1px solid #edf0f5;padding-top:14px}
+.detail-section h3{font-size:15px;margin:0 0 10px}
+.detail-review-note{font-size:12px;line-height:1.5;color:#68758b;background:#fff8e8;border:1px solid #f1e3bb;border-radius:10px;padding:11px}
+.product-detail-panel .rating-compare{margin-top:8px}
+.product-detail-panel .review-actions{margin-top:12px}
+.card .producthead{cursor:pointer}
+.card .producthead:focus{outline:2px solid #365cf5;outline-offset:3px;border-radius:10px}
+
 </style>
 </head>
 <body>
@@ -179,6 +194,17 @@ footer{background:var(--navy);color:#cbd5e8;padding:27px max(5%,calc((100% - 116
 </main>
 <footer><strong>BestDeal India</strong><br><span data-en="An independent product discovery prototype. Retailer names and trademarks belong to their respective owners. BestDeal India is not affiliated with or endorsed by Amazon, Flipkart or other retailers." data-mr="हे स्वतंत्र प्रॉडक्ट शोध आणि तुलना करण्याचे प्रोटोटाइप आहे. विक्रेत्यांची नावे आणि ट्रेडमार्क त्यांच्या संबंधित मालकांचे आहेत. BestDeal India चा Amazon, Flipkart किंवा इतर विक्रेत्यांशी अधिकृत संबंध नाही." data-hi="यह एक स्वतंत्र प्रोडक्ट तुलना प्रोटोटाइप है। सभी स्टोर के नाम और ट्रेडमार्क उनके संबंधित मालिकों के हैं। BestDeal India का Amazon, Flipkart या अन्य स्टोर से कोई आधिकारिक संबंध नहीं है।">An independent product discovery prototype. Retailer names and trademarks belong to their respective owners. BestDeal India is not affiliated with or endorsed by Amazon, Flipkart or other retailers.</span><br><br>© 2026 BestDeal India · <span data-en="Free starter website — no paid server or database required." data-mr="मोफत सुरुवातीची वेबसाइट — सशुल्क सर्व्हर किंवा डेटाबेसची गरज नाही." data-hi="शुरुआती वेबसाइट मुफ्त है — पेड सर्वर या डेटाबेस की जरूरत नहीं।">Free starter website — no paid server or database required.</span></footer>
 
+
+<div class="product-detail-modal" id="productDetailModal" role="dialog" aria-modal="true" aria-labelledby="productDetailTitle">
+  <div class="product-detail-panel">
+    <div class="product-detail-top">
+      <h2 class="product-detail-title" id="productDetailTitle">Product details</h2>
+      <button class="product-detail-close" type="button" id="closeProductDetail" aria-label="Close">×</button>
+    </div>
+    <div id="productDetailBody"></div>
+  </div>
+</div>
+
 <div class="review-modal" id="reviewModal" role="dialog" aria-modal="true" aria-labelledby="reviewModalTitle">
   <div class="review-panel">
     <button class="review-close" type="button" id="closeReview" aria-label="Close">×</button>
@@ -206,6 +232,38 @@ function filter(){const q=input.value.trim().toLowerCase();let count=0;cards.for
 form.addEventListener('submit',e=>{e.preventDefault();filter();document.getElementById('results').scrollIntoView({behavior:'smooth',block:'start'})});
 document.querySelectorAll('.chip').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.chip').forEach(x=>x.classList.remove('active'));b.classList.add('active');category=b.dataset.cat;filter()}));
 document.getElementById('languageSelect').addEventListener('change',(e)=>{lang=e.target.value;document.documentElement.lang=lang;document.querySelectorAll('[data-en][data-hi]').forEach(el=>{if(el.dataset[lang]) el.textContent=el.dataset[lang]});input.placeholder=lang==='en'?'Search mobiles, fashion, groceries, appliances…':lang==='hi'?'मोबाइल, फैशन, किराना, उपकरण खोजें…':'मोबाईल, फॅशन, किराणा, उपकरणे शोधा…';document.querySelectorAll('.store a').forEach(a=>a.textContent=lang==='en'?'Find price ↗':lang==='hi'?'कीमत देखें ↗':'किंमत पाहा ↗');filter()});
+
+
+// Open a dedicated product page-style panel when a visitor taps a product heading/image.
+const productDetailModal=document.getElementById('productDetailModal');
+const productDetailBody=document.getElementById('productDetailBody');
+function openProductDetails(card){
+  const name=card.querySelector('h3')?.textContent||'Product details';
+  document.getElementById('productDetailTitle').textContent=name;
+  productDetailBody.replaceChildren();
+  const head=card.querySelector('.producthead');
+  const price=card.querySelector('.pricebox');
+  const ratings=card.querySelector('.rating-compare');
+  const buyer=card.querySelector('.review');
+  const actions=card.querySelector('.review-actions');
+  const count=card.querySelector('[data-review-count]');
+  [head,price,ratings,buyer,actions,count].forEach(node=>{
+    if(node){const clone=node.cloneNode(true);productDetailBody.appendChild(clone);}
+  });
+  const note=document.createElement('div');
+  note.className='detail-section';
+  note.innerHTML='<h3>Customer reviews and ratings</h3><div class="detail-review-note">Only original ratings and reviews published by each retailer should appear here. Live retailer data is not connected yet, so this page will show “Not connected” rather than inventing ratings or customer comments.</div>';
+  productDetailBody.appendChild(note);
+  productDetailModal.classList.add('open');
+}
+document.querySelectorAll('.card .producthead').forEach(head=>{
+  head.setAttribute('role','button');head.setAttribute('tabindex','0');
+  head.setAttribute('aria-label','Open product details for '+(head.querySelector('h3')?.textContent||'product'));
+  head.addEventListener('click',()=>openProductDetails(head.closest('.card')));
+  head.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openProductDetails(head.closest('.card'));}});
+});
+document.getElementById('closeProductDetail').addEventListener('click',()=>productDetailModal.classList.remove('open'));
+productDetailModal.addEventListener('click',e=>{if(e.target===productDetailModal)productDetailModal.classList.remove('open')});
 
 const reviewModal=document.getElementById('reviewModal');
 let activeReviewCard=null, chosenStars=0;
