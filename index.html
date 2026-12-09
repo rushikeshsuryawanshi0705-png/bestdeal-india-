@@ -184,9 +184,24 @@ const retailers=[
   {name:'Decathlon',url:q=>'https://www.decathlon.in/search?query='+encodeURIComponent(q)},
   {name:'IndiaMART',url:q=>'https://dir.indiamart.com/search.mp?ss='+encodeURIComponent(q)}
 ];
-function retailerLinks(query,container){container.innerHTML='';retailers.forEach(store=>{const a=document.createElement('a');a.href=store.url(query);a.target='_blank';a.rel='noopener noreferrer';a.textContent=store.name+' ↗';a.dataset.store=store.name;container.appendChild(a)});}
-// Give every starter product links to search the same item across the retailer directory.
-cards.forEach(card=>{const box=card.querySelector('.pricebox');if(!box)return;const q=card.dataset.search||card.querySelector('h3')?.textContent||card.dataset.name;box.innerHTML='<div class="store"><strong>Search this product on stores</strong><span class="meta">No live price feed</span></div>';const list=document.createElement('div');list.className='external-search';retailerLinks(q,list);box.appendChild(list)});
+// Match stores to the product category so shoppers are not sent to irrelevant retailers.
+const categoryRetailers={
+  mobiles:['Amazon','Flipkart','Tata CLiQ','Croma','Reliance Digital','Vijay Sales','JioMart'],
+  computers:['Amazon','Flipkart','Tata CLiQ','Croma','Reliance Digital','Vijay Sales'],
+  appliances:['Amazon','Flipkart','Tata CLiQ','Croma','Reliance Digital','Vijay Sales','JioMart'],
+  audio:['Amazon','Flipkart','Croma','Reliance Digital','Vijay Sales','Tata CLiQ'],
+  fashion:['Amazon','Flipkart','Myntra','AJIO','Meesho','Shopsy','Snapdeal','Tata CLiQ'],
+  beauty:['Amazon','Flipkart','Nykaa','Purplle','Myntra','AJIO'],
+  grocery:['Amazon','Flipkart','JioMart','BigBasket'],
+  baby:['Amazon','Flipkart','FirstCry','Meesho'],
+  home:['Amazon','Flipkart','Pepperfry','Tata CLiQ','Meesho','Snapdeal'],
+  fitness:['Amazon','Flipkart','Decathlon','Myntra'],
+  toys:['Amazon','Flipkart','FirstCry','Meesho'],
+  books:['Amazon','Flipkart','Snapdeal']
+};
+function retailerLinks(query,container,categoryName){container.innerHTML='';const allowed=categoryRetailers[categoryName];const choices=allowed?retailers.filter(store=>allowed.includes(store.name)):retailers;choices.forEach(store=>{const a=document.createElement('a');a.href=store.url(query);a.target='_blank';a.rel='noopener noreferrer';a.textContent=store.name+' ↗';a.dataset.store=store.name;container.appendChild(a)});}
+// Give every starter product relevant retailer search links for its category.
+cards.forEach(card=>{const box=card.querySelector('.pricebox');if(!box)return;const q=card.dataset.search||card.querySelector('h3')?.textContent||card.dataset.name;box.innerHTML='<div class="store"><strong>Search this product on relevant stores</strong><span class="meta">No live price feed</span></div>';const list=document.createElement('div');list.className='external-search';retailerLinks(q,list,card.dataset.cat);box.appendChild(list)});
 
 function filter(){const raw=input.value.trim(),q=raw.toLowerCase();let count=0;cards.forEach(c=>{const terms=(c.dataset.name+' '+c.dataset.search+' '+c.querySelector('h3')?.textContent).toLowerCase();const ok=(category==='all'||c.dataset.cat===category)&&(!q||terms.includes(q));c.style.display=ok?'flex':'none';if(ok)count++});empty.style.display=count?'none':'block';document.getElementById('emptyMessage').textContent=raw?(lang==='mr'?'“'+raw+'” साठी नमुना कॅटलॉगमध्ये उत्पादन सापडले नाही. खालील स्टोअर्सवर हा शोध सुरू ठेवा.':lang==='hi'?'“'+raw+'” कैटलॉग में नहीं मिला। नीचे दिए गए स्टोर पर खोज जारी रखें.':'No catalogue match for “'+raw+'”. Continue your search on these stores:'):(lang==='mr'?'कृपया प्रॉडक्ट शोधा किंवा दुसरी श्रेणी निवडा.':lang==='hi'?'कृपया कोई प्रोडक्ट खोजें या दूसरी श्रेणी चुनें।':'Try a product search or choose another category.');retailerLinks(raw||'popular products',document.getElementById('externalSearch'));title.textContent=q?(lang==='en'?'Search results for “'+raw+'”':lang==='hi'?'“'+raw+'” के लिए परिणाम':'“'+raw+'” साठी शोध परिणाम'):(lang==='en'?'Explore popular products':lang==='hi'?'लोकप्रिय प्रोडक्ट देखें':'लोकप्रिय प्रॉडक्ट्स पाहा')}
 form.addEventListener('submit',e=>{e.preventDefault();filter();const searchTerm=input.value.trim();const resultCount=cards.filter(c=>c.style.display!=='none').length;if(searchTerm)trackEvent('search',{search_term:searchTerm,result_count:resultCount,category:category});document.getElementById('results').scrollIntoView({behavior:'smooth',block:'start'})});
